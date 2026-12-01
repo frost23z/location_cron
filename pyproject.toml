@@ -14,6 +14,7 @@ dependencies = [
 
 [dependency-groups]
 dev = [
+  "django-stubs>=6.1.2",
   "pyrefly>=1.5.1",
 ]
 
