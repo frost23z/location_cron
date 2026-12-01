@@ -31,6 +31,7 @@ ALLOWED_HOSTS = []
 # Application definition
 
 INSTALLED_APPS = [
+    "location_cron.apps.LocationCronConfig",
     "django.contrib.admin",
     "django.contrib.auth",
     "django.contrib.contenttypes",
