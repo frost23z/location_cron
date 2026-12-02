@@ -1,6 +1,6 @@
 services:
   db:
-    image: postgres:18
+    image: postgis/postgis:18-3.7
     container_name: cron_intro
     restart: unless-stopped
     environment:
