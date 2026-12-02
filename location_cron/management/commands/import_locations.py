@@ -2,6 +2,7 @@ import csv
 from pathlib import Path
 
 from django.conf import settings
+from django.contrib.gis.geos import GEOSGeometry, Point
 from django.core.management.base import BaseCommand, CommandError
 from django.db import transaction
 
@@ -34,13 +35,20 @@ class Command(BaseCommand):
             locations = [
                 Location(
                     location_id=int(row["location_id"]),
-                    latitude=row["latitude"],
-                    longitude=row["longitude"],
+                    coordinates=Point(
+                        float(row["longitude"]),
+                        float(row["latitude"]),
+                        srid=4326,
+                    ),
                     country_code=row["country_code"],
                     city=row["city"],
                     state=row["state"],
                     location_name=row["location_name"],
-                    bounding_polygon=row["bounding_polygon"],
+                    bounding_polygon=(
+                        GEOSGeometry(row["bounding_polygon"], srid=4326)
+                        if row["bounding_polygon"]
+                        else None
+                    ),
                 )
                 for row in reader
             ]
@@ -50,8 +58,7 @@ class Command(BaseCommand):
                 locations,
                 update_conflicts=True,
                 update_fields=[
-                    "latitude",
-                    "longitude",
+                    "coordinates",
                     "country_code",
                     "city",
                     "state",
