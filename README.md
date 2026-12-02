@@ -1,12 +1,13 @@
 # Location Cron
 
-A Django project for importing and managing location data in PostgreSQL. It provides a custom management command to load location records from CSV files, supporting both default and custom file paths.
+A Django project for importing and managing location data in PostgreSQL/PostGIS. It provides a custom management command to load location records from CSV files, supporting both default and custom file paths.
 
 ## Prerequisites
 
 - [uv](https://docs.astral.sh/uv/) (installs the pinned Python version for you)
 - [Docker](https://docs.docker.com/get-docker/) with Docker Compose
 - [just](https://just.systems/) (optional, for the shortcut commands)
+- GDAL, GEOS and PROJ system libraries (required by `django.contrib.gis` when running Django on your machine, for example `brew install gdal` on macOS or `apt install gdal-bin libgdal-dev` on Debian/Ubuntu)
 
 ## Getting started
 
@@ -34,6 +35,19 @@ A Django project for importing and managing location data in PostgreSQL. It prov
    uv run python manage.py import_locations
    ```
 
+5. **(Optional) Browse locations in the admin**
+
+   ```bash
+   uv run python manage.py createsuperuser
+   uv run python manage.py runserver
+   ```
+
+   Then open <http://127.0.0.1:8000/admin/> and log in.
+
+## Admin
+
+`Location` is registered in the Django admin using `GISModelAdmin`, which shows `coordinates` and `bounding_polygon` on an interactive map. The list view shows ID, name, city, state, country code and last update, and can be searched by name, city or state. `created_at` and `updated_at` are read-only.
+
 ## Importing locations
 
 ```bash
@@ -50,7 +64,7 @@ uv run python manage.py import_locations [--csv-file PATH]
 
 ## Database
 
-Docker Compose runs a `postgres:18` container named `cron_intro` with a persistent volume.
+Docker Compose runs a `postgis/postgis:18-3.7` container named `cron_intro` with a persistent volume.
 
 | Setting  | Value       |
 | -------- | ----------- |
@@ -76,6 +90,7 @@ All credentials are hardcoded in `compose.yaml` and `core/settings.py`.
 .
 ├── core/                      # Django project (settings, urls, asgi/wsgi)
 ├── location_cron/             # Main app
+│   ├── admin.py               # Location admin
 │   ├── app_data/dynamic/      # Bundled locations.csv
 │   ├── management/commands/   # import_locations command
 │   ├── migrations/
