@@ -1,15 +1,24 @@
-from django.db import models
+from django.contrib.gis.db import models
 
 
 class Location(models.Model):
     location_id = models.PositiveIntegerField(primary_key=True)
-    latitude = models.DecimalField(max_digits=9, decimal_places=6)
-    longitude = models.DecimalField(max_digits=9, decimal_places=6)
+    coordinates = models.PointField(
+        geography=True,
+        srid=4326,
+        null=True,
+        blank=True,
+    )
     country_code = models.CharField(max_length=2)
     city = models.CharField(max_length=50)
     state = models.CharField(max_length=50)
     location_name = models.CharField(max_length=255)
-    bounding_polygon = models.TextField()
+    bounding_polygon = models.PolygonField(
+        geography=True,
+        srid=4326,
+        null=True,
+        blank=True,
+    )
     created_at = models.DateTimeField(auto_now_add=True, db_index=True)
     updated_at = models.DateTimeField(auto_now=True, db_index=True)
 
