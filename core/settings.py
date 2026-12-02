@@ -39,6 +39,7 @@ INSTALLED_APPS = [
     "django.contrib.staticfiles",
     "django.contrib.gis",
     "location_cron.apps.LocationCronConfig",
+    "rental_property_cron.apps.RentalPropertyCronConfig",
 ]
 
 MIDDLEWARE = [
