@@ -62,3 +62,29 @@ class Review(models.Model):
 
     def __str__(self) -> str:
         return f"{self.review_id} ({self.property_id})"
+
+
+class PropertyImage(models.Model):
+    property = models.ForeignKey(
+        RentalProperty,
+        on_delete=models.CASCADE,
+        related_name="property_images",
+        db_column="property_id",
+    )
+    url = models.URLField(max_length=500, primary_key=True)
+    label = models.CharField(max_length=255, null=True, blank=True)
+    height = models.PositiveIntegerField(null=True, blank=True)
+    width = models.PositiveIntegerField(null=True, blank=True)
+    created_at = models.DateTimeField(auto_now_add=True, db_index=True)
+    updated_at = models.DateTimeField(auto_now=True, db_index=True)
+
+    class Meta:
+        db_table = "property_images"
+        verbose_name = "Property image"
+        verbose_name_plural = "Property images"
+        constraints = (
+            models.UniqueConstraint(fields=["property", "url"], name="unique_property_image_url"),
+        )
+
+    def __str__(self) -> str:
+        return f"{self.property_id}: {self.url}"
