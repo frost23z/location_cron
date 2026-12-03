@@ -71,7 +71,7 @@ class PropertyImage(models.Model):
         related_name="property_images",
         db_column="property_id",
     )
-    url = models.URLField(max_length=500, primary_key=True)
+    url = models.URLField(max_length=500)
     label = models.CharField(max_length=255, null=True, blank=True)
     height = models.PositiveIntegerField(null=True, blank=True)
     width = models.PositiveIntegerField(null=True, blank=True)
