@@ -27,7 +27,7 @@ class Command(BaseCommand):
             csv_file = settings.BASE_DIR / csv_file
 
         if not csv_file.is_file():
-            raise CommandError(f"CSV file not found: {csv_file}")  # noqa: TRY003
+            raise CommandError(f"CSV file not found: {csv_file}")
 
         with csv_file.open(newline="", encoding="utf-8") as file:
             reader = csv.DictReader(file)

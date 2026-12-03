@@ -21,7 +21,7 @@ class Command(BaseCommand):
         if not filepath.is_absolute():
             filepath = settings.BASE_DIR / filepath
         if not filepath.is_file():
-            raise CommandError(f"ZIP file not found: {filepath}")  # noqa: TRY003
+            raise CommandError(f"ZIP file not found: {filepath}")
 
         date = _validate_date_format(filepath)
 
@@ -46,12 +46,12 @@ class Command(BaseCommand):
 
                     member.filename = member_path.name  # drop nested folders
                     if member.filename in extracted:
-                        raise CommandError(f"Duplicate file name in ZIP: {member.filename}")  # noqa: TRY003
+                        raise CommandError(f"Duplicate file name in ZIP: {member.filename}")
                     extracted.add(member.filename)
 
                     zip_ref.extract(member, destination_dir)
         except zipfile.BadZipFile as exc:
-            raise CommandError(f"Invalid ZIP file: {filepath}") from exc  # noqa: TRY003
+            raise CommandError(f"Invalid ZIP file: {filepath}") from exc
 
         self.stdout.write(
             self.style.SUCCESS(f"Extracted {len(extracted)} files to {destination_dir}")
@@ -61,11 +61,11 @@ class Command(BaseCommand):
 def _validate_date_format(filepath: Path) -> str:
     date_str = filepath.stem.split("_")[-1]
     if len(date_str) != 8 or not date_str.isdigit():
-        raise CommandError(f"Invalid date in file name '{date_str}': expected *_YYYYMMDD.zip")  # noqa: TRY003
+        raise CommandError(f"Invalid date in file name '{date_str}': expected *_YYYYMMDD.zip")
     try:
         return str(
             datetime.strptime(date_str, DATE_FORMAT).date()  # noqa: DTZ007
         )  # valid date in YYYY-MM-DD format
 
     except ValueError as exc:
-        raise CommandError(f"Invalid date in file name '{filepath.name}': not a real date") from exc  # noqa: TRY003
+        raise CommandError(f"Invalid date in file name '{filepath.name}': not a real date") from exc

@@ -46,6 +46,9 @@ lint.select = [
   "UP",    # Python modernization
 ]
 
+[tool.ruff.lint.per-file-ignores]
+"**/commands/**.py" = [ "TRY003" ]
+
 [tool.pyrefly]
 project-includes = [
   "**/*.py*",
