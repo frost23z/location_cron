@@ -38,6 +38,7 @@ INSTALLED_APPS = [
     "django.contrib.messages",
     "django.contrib.staticfiles",
     "django.contrib.gis",
+    "django.contrib.postgres",
     "location_cron.apps.LocationCronConfig",
     "rental_property_cron.apps.RentalPropertyCronConfig",
 ]
