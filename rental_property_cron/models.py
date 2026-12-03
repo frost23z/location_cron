@@ -36,3 +36,29 @@ class RentalProperty(models.Model):
 
     def __str__(self) -> str:
         return f"{self.property_id} - {self.property_name}"
+
+
+class Review(models.Model):
+    review_id = models.CharField(max_length=20, primary_key=True)
+    property = models.ForeignKey(
+        RentalProperty,
+        on_delete=models.CASCADE,
+        related_name="reviews",
+        db_column="property_id",
+    )
+    reviewer_name = models.CharField(max_length=255)
+    short_description = models.CharField(max_length=500)
+    review_score = models.DecimalField(max_digits=4, decimal_places=1)
+    checkin_date = models.DateField()
+    checkout_date = models.DateField()
+    review_date = models.DateField()
+    created_at = models.DateTimeField(auto_now_add=True, db_index=True)
+    updated_at = models.DateTimeField(auto_now=True, db_index=True)
+
+    class Meta:
+        db_table = "property_reviews"
+        verbose_name = "Review"
+        verbose_name_plural = "Reviews"
+
+    def __str__(self) -> str:
+        return f"{self.review_id} ({self.property_id})"
