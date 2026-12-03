@@ -169,6 +169,6 @@ class Command(BaseCommand):
                         "width",
                         "updated_at",
                     ],
-                    unique_fields=["url"],
+                    unique_fields=["property_id", "url"],
                 )
         self.stdout.write(self.style.SUCCESS(f"Successfully imported data from {import_dir}"))

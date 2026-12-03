@@ -41,8 +41,8 @@ class ReviewAdmin(admin.ModelAdmin):
 
 @admin.register(PropertyImage)
 class PropertyImageAdmin(admin.ModelAdmin):
-    list_display = ("property_id", "url", "created_at", "updated_at")
+    list_display = ("id", "property_id", "url", "created_at", "updated_at")
     search_fields = ("property__property_id", "url")
     autocomplete_fields = ("property",)
     readonly_fields = ("created_at", "updated_at")
-    ordering = ("url", "property_id")
+    ordering = ("id", "url", "property_id")
