@@ -1,5 +1,6 @@
 import csv
 import json
+import logging
 import re
 from collections import defaultdict
 from decimal import ROUND_HALF_UP, Decimal
@@ -12,6 +13,8 @@ from django.db import transaction
 
 from location_cron.models import Location
 from rental_property_cron.models import PropertyImage, RentalProperty, Review
+
+logger = logging.getLogger("import_property_data")
 
 DATE_DIR_PATTERN = re.compile(r"\d{4}-\d{2}-\d{2}")
 LISTING_DIR = settings.BASE_DIR / "rental_property_cron/app_data/dynamic/property_listing"
@@ -96,6 +99,13 @@ class Command(BaseCommand):
                     .values_list("location_id", "country_code")
                     .first()
                 )
+                if not location_data:
+                    logger.error(
+                        "No location matched for property %s (latitude=%s, longitude=%s)",
+                        row["property_id"],
+                        row["latitude"],
+                        row["longitude"],
+                    )
 
                 property_scores = scores.get(row["property_id"], [])
 
