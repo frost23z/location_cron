@@ -2,13 +2,12 @@ import logging
 from collections import defaultdict
 from decimal import ROUND_HALF_UP, Decimal
 
-from django.contrib.gis.db.models.functions import Distance
 from django.contrib.gis.geos import Point
 from django.core.management.base import BaseCommand, CommandError
 from django.db import transaction
 
-from location_cron.models import Location
 from rental_property_cron.models import PropertyImage, RentalProperty, Review
+from rental_property_cron.utils.find_location import find_location
 from rental_property_cron.utils.resolve_import_dir import load_files, resolve_import_dir
 
 logger = logging.getLogger("import_property_data")
@@ -60,20 +59,7 @@ class Command(BaseCommand):
                 float(row["latitude"]),
                 srid=4326,
             )
-            location_data = (
-                Location.objects.filter(bounding_polygon__covers=point)
-                .annotate(distance=Distance("coordinates", point))
-                .order_by("distance", "location_id")
-                .values_list("location_id", "country_code")
-                .first()
-            )
-            if not location_data:
-                logger.error(
-                    "No location matched for property %s (latitude=%s, longitude=%s)",
-                    row["property_id"],
-                    row["latitude"],
-                    row["longitude"],
-                )
+            location_data = find_location(row["property_id"], point)
 
             property_scores = scores.get(row["property_id"], [])
 
