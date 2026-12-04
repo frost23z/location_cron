@@ -1,11 +1,9 @@
 import csv
 import json
 import logging
-import re
 from collections import defaultdict
 from decimal import ROUND_HALF_UP, Decimal
 
-from django.conf import settings
 from django.contrib.gis.db.models.functions import Distance
 from django.contrib.gis.geos import Point
 from django.core.management.base import BaseCommand, CommandError
@@ -13,11 +11,9 @@ from django.db import transaction
 
 from location_cron.models import Location
 from rental_property_cron.models import PropertyImage, RentalProperty, Review
+from rental_property_cron.utils.resolve_import_dir import resolve_import_dir
 
 logger = logging.getLogger("import_property_data")
-
-DATE_DIR_PATTERN = re.compile(r"\d{4}-\d{2}-\d{2}")
-LISTING_DIR = settings.BASE_DIR / "rental_property_cron/app_data/dynamic/property_listing"
 
 
 class Command(BaseCommand):
@@ -27,12 +23,10 @@ class Command(BaseCommand):
         parser.add_argument("date", type=str, help="Folder to import, as YYYY-MM-DD")
 
     def handle(self, *args, **options):
-        date = options["date"]
-        if not DATE_DIR_PATTERN.fullmatch(date):
-            raise CommandError(f"Invalid date format: {date}. Expected YYYY-MM-DD.")
-        import_dir = LISTING_DIR / date
-        if not import_dir.is_dir():
-            raise CommandError(f"Import directory not found: {import_dir}")
+        try:
+            import_dir = resolve_import_dir(options["date"])
+        except Exception as exc:
+            raise CommandError(str(exc)) from exc
 
         self.stdout.write(self.style.SUCCESS(f"Importing data from {import_dir}"))
 
