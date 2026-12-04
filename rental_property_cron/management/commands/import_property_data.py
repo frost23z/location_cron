@@ -6,7 +6,7 @@ from django.core.management.base import BaseCommand, CommandError
 from django.db import transaction
 
 from rental_property_cron.models import PropertyImage, RentalProperty, Review
-from rental_property_cron.utils.find_location import find_location
+from rental_property_cron.utils.find_location import resolve_location
 from rental_property_cron.utils.ratings import average_score, group_scores
 from rental_property_cron.utils.resolve_import_dir import load_files, resolve_import_dir
 
@@ -43,6 +43,10 @@ class Command(BaseCommand):
         ]
         scores = group_scores(review_list)
 
+        existing_properties = RentalProperty.objects.only(
+            "coordinates", "location", "country_code"
+        ).in_bulk([row["property_id"] for row in raw_data.property_rows])
+
         property_images = []
 
         properties_list = []
@@ -56,7 +60,9 @@ class Command(BaseCommand):
                 float(row["latitude"]),
                 srid=4326,
             )
-            location_data = find_location(row["property_id"], point)
+            location_data = resolve_location(
+                row["property_id"], point, existing_properties.get(row["property_id"])
+            )
 
             property_obj = RentalProperty(
                 property_id=row["property_id"],
