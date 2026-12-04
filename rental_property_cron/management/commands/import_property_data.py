@@ -1,6 +1,5 @@
 import logging
-from collections import defaultdict
-from decimal import ROUND_HALF_UP, Decimal
+from decimal import Decimal
 
 from django.contrib.gis.geos import Point
 from django.core.management.base import BaseCommand, CommandError
@@ -8,6 +7,7 @@ from django.db import transaction
 
 from rental_property_cron.models import PropertyImage, RentalProperty, Review
 from rental_property_cron.utils.find_location import find_location
+from rental_property_cron.utils.ratings import average_score, group_scores
 from rental_property_cron.utils.resolve_import_dir import load_files, resolve_import_dir
 
 logger = logging.getLogger("import_property_data")
@@ -28,23 +28,20 @@ class Command(BaseCommand):
         except Exception as exc:
             raise CommandError(str(exc)) from exc
 
-        review_list = []
-        scores: defaultdict[str, list[Decimal]] = defaultdict(list)
-        for review_row in raw_data.review_rows:
-            score = Decimal(review_row["review_score"])
-            scores[review_row["property_id"]].append(score)
-            review_list.append(
-                Review(
-                    review_id=review_row["review_id"],
-                    property_id=review_row["property_id"],
-                    reviewer_name=review_row["reviewer_name"],
-                    short_description=review_row["short_description"],
-                    review_score=score,
-                    checkin_date=review_row["checkin_date"],
-                    checkout_date=review_row["checkout_date"],
-                    review_date=review_row["review_date"],
-                )
+        review_list = [
+            Review(
+                review_id=review_row["review_id"],
+                property_id=review_row["property_id"],
+                reviewer_name=review_row["reviewer_name"],
+                short_description=review_row["short_description"],
+                review_score=Decimal(review_row["review_score"]),
+                checkin_date=review_row["checkin_date"],
+                checkout_date=review_row["checkout_date"],
+                review_date=review_row["review_date"],
             )
+            for review_row in raw_data.review_rows
+        ]
+        scores = group_scores(review_list)
 
         property_images = []
 
@@ -61,17 +58,6 @@ class Command(BaseCommand):
             )
             location_data = find_location(row["property_id"], point)
 
-            property_scores = scores.get(row["property_id"], [])
-
-            average_rating = (
-                (sum(property_scores) / Decimal(len(property_scores))).quantize(
-                    Decimal("0.01"),
-                    rounding=ROUND_HALF_UP,
-                )
-                if property_scores
-                else None
-            )
-
             property_obj = RentalProperty(
                 property_id=row["property_id"],
                 property_name=row["property_name"],
@@ -79,7 +65,7 @@ class Command(BaseCommand):
                 coordinates=point,
                 number_of_bedrooms=row["number_of_bedrooms"],
                 number_of_bathrooms=row["number_of_bathrooms"],
-                average_rating=average_rating,
+                average_rating=average_score(scores.get(row["property_id"], [])),
                 location_id=location_data[0] if location_data else None,
                 country_code=location_data[1] if location_data else None,
                 policy=raw_data.details.get(row["property_id"], {}).get("policy", {}),
