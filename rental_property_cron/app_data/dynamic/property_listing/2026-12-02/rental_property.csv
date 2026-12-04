@@ -1,0 +1,1501 @@
+property_id,property_name,usd_price,latitude,longitude,number_of_bedrooms,number_of_bathrooms
+TR-00000003,Spacious Tri-Cities Guesthouse - Workspace Ready,52.07,46.229802,-119.182911,2,3
+TR-00000005,Charming Business Bay Villa with Quiet Neighborhood,680.63,25.171738,55.256884,3,3
+TR-00000006,Kanchipuram Seaside Loft,48.69,12.815348,79.639909,2,1
+TR-00000007,Dehradun Loft with Near Transit,122.13,30.250925,78.064806,1,2
+TR-00000014,Spacious Suite Near São Leopoldo,550.34,-29.781422,-51.124148,1,2
+TR-00000015,Spacious Nara-shi Cottage - Near Transit,293.60,34.691230,135.821497,5,4
+TR-00000018,Cozy Apartment Near Weston,65.41,26.103711,-80.445787,2,2
+TR-00000019,Auburn Loft with Private Pool,93.74,32.650540,-85.592007,4,1
+TR-00000023,Quiet Penthouse Near Barberton,103.18,-25.822263,30.992236,2,1
+TR-00000034,Quiet Arequipa Apartment - Family Friendly,328.33,-16.401472,-71.537786,2,2
+TR-00000035,Luxury Metairie Condo - Family Friendly,1007.77,29.979620,-90.155870,2,2
+TR-00000037,Quiet Yonkers Bungalow - Kitchenette,194.29,40.944117,-73.891365,3,1
+TR-00000038,Centro Sunny Suite,113.53,28.131191,-15.427381,2,3
+TR-00000044,Dubai Festival City Elegant Studio,147.70,25.233609,55.345472,4,2
+TR-00000050,Sunny Livonia Guesthouse with Resort Amenities,120.08,42.380744,-83.346165,3,4
+TR-00000052,San Miguel de Allende Apartment with Hot Tub,62.34,20.861213,-100.841876,5,3
+TR-00000056,Contemporary Praga Północ Bungalow with Near Transit,125.98,52.256466,21.042470,2,1
+TR-00000057,Marriott Lefortovo at Times Square,237.56,55.756326,37.691013,1,2
+TR-00000058,Westonaria Guesthouse with Workspace Ready,705.99,-26.357822,27.669644,3,4
+TR-00000061,Stylish Valparaíso Villa with Workspace Ready,169.70,-33.029882,-71.618274,1,2
+TR-00000063,Spacious Resort Near Jardim Helena,102.36,-23.490686,-46.418769,1,2
+TR-00000066,Historic Condo Near N'dalatando,307.11,-9.130349,14.770000,1,2
+TR-00000069,Amagasaki Studio with Free Parking,74.52,34.746449,135.386219,1,2
+TR-00000071,Hilton Neuwied at Bell Rock,46.82,50.459000,7.443505,4,4
+TR-00000073,Celle Apartment with Workspace Ready,412.30,52.665285,9.942094,1,1
+TR-00000075,Downtown Achalpur Bungalow with Near Transit,92.33,21.288124,77.477667,1,1
+TR-00000076,Holiday Inn Sikasso at Market Square,1029.40,11.381638,-5.570631,2,3
+TR-00000081,Repentigny Condo with Resort Amenities,440.83,45.743215,-73.446962,2,1
+TR-00000083,Elegant Heidelberg Condo - Kitchenette,143.48,49.413631,8.620014,3,1
+TR-00000086,Marriott Galesong at Main Street,412.69,-5.337939,119.368986,3,3
+TR-00000087,Historic Suite Near Croydon,80.71,51.373055,-0.106442,4,3
+TR-00000092,Epworth Cabin with Free Parking,63.00,-17.881917,31.156787,3,1
+TR-00000093,Residence Inn Shulin at Central Park,276.31,24.995297,121.403813,2,1
+TR-00000100,Zarechnyy Stylish Apartment,171.98,53.242493,45.161938,4,5
+TR-00000101,Antofagasta Spacious Cottage,224.25,-23.358722,-70.671760,3,1
+TR-00000103,Holiday Inn Mabopane at Arts Quarter,365.23,-25.494750,28.050317,6,5
+TR-00000104,Historic Marseille 08 Resort with City Center,320.43,43.276553,5.388310,1,1
+TR-00000106,Bright Quatre Bornes Loft - City Center,103.51,-20.257131,57.481790,3,3
+TR-00000109,Limón Boutique Suite,981.75,9.924403,-83.040114,3,1
+TR-00000111,Hyatt Xai-Xai at Main Street,970.39,-24.961051,33.529474,3,2
+TR-00000112,Cardiff Quiet Cottage,74.74,51.439778,-3.217425,2,2
+TR-00000113,Elegant Loft Near Arlington,90.75,32.731236,-97.146736,2,1
+TR-00000117,Elegant Sandu Bungalow with Free Parking,135.74,19.811125,109.177119,4,1
+TR-00000120,Stylish Ettadhamen Resort with Rooftop Terrace,116.78,36.832211,10.106531,2,1
+TR-00000127,Laibin Contemporary Penthouse,83.89,24.004135,109.406594,4,1
+TR-00000130,Tracy Boutique Resort,365.84,37.662591,-121.465853,2,3
+TR-00000132,Kariya Cabin with City Center,185.01,34.981091,136.985433,3,1
+TR-00000139,Stylish Studio Near San Francisco De Borja,1081.74,-12.094223,-77.005361,2,3
+TR-00000140,Sheraton San Carlos del Zulia at Harbor View,124.69,9.103144,-71.871014,2,2
+TR-00000143,Elegant Villa Near Lagarto,108.57,-10.790980,-37.774347,3,1
+TR-00000144,Contemporary Gwalior Resort with Family Friendly,322.75,26.247159,78.049341,2,2
+TR-00000146,Contemporary Kobe Cottage with Resort Amenities,115.60,34.708087,135.180276,2,3
+TR-00000147,Minami-Alps Sunny Bungalow,231.88,35.622085,138.453464,3,1
+TR-00000150,Residence Inn Kuala Krai at Market Square,113.64,5.475010,102.057457,1,1
+TR-00000151,Spacious Francisco Beltrão Loft - Rooftop Terrace,154.35,-26.175478,-53.051977,5,4
+TR-00000152,City of Westminster Apartment with Great Views,244.36,51.504031,-0.145576,3,2
+TR-00000155,Sunny Warabi Penthouse - Resort Amenities,237.72,35.828852,139.687005,2,2
+TR-00000167,Modern Xinyi Villa with Resort Amenities,581.71,22.271889,111.054361,3,2
+TR-00000170,Cruzeiro do Sul Penthouse with Near Transit,383.44,-7.208380,-72.302487,3,1
+TR-00000171,Hyatt Techiman at Market Square,181.15,7.565425,-2.106153,5,3
+TR-00000175,Parand Cozy Loft,1163.25,35.451869,50.945545,3,2
+TR-00000176,Rouissat Spacious Loft,47.45,31.923014,5.343606,2,3
+TR-00000183,Zhuhai Cottage with Balcony Views,110.69,22.258586,113.565498,3,4
+TR-00000184,Quiet El Kelaa des Srarhna Guesthouse with Workspace Ready,186.79,32.053012,-7.207555,3,2
+TR-00000187,Marriott Frontera at University District,113.89,26.915426,-101.439713,3,2
+TR-00000188,Contemporary Guesthouse Near Alwar,75.01,27.800806,76.848534,1,1
+TR-00000189,Bright Floriano Cabin - Quiet Neighborhood,69.25,-6.638717,-42.575081,2,3
+TR-00000190,Marriott Taranto at Arts Quarter,201.26,40.282420,17.364211,2,2
+TR-00000191,Beloretsk Studio with Quiet Neighborhood,483.37,54.077347,58.551761,2,2
+TR-00000193,Marriott Junlian at University District,335.53,28.124882,104.605702,5,5
+TR-00000199,Cozy Gemena Penthouse with Great Views,465.80,3.474457,20.117276,3,3
+TR-00000203,Maradi Seaside Villa,235.19,13.663006,7.168931,4,2
+TR-00000207,Minden Seaside Townhouse,95.79,52.276413,9.011587,3,1
+TR-00000213,Sunny Beipiao Cabin - Hot Tub,101.03,41.888374,120.916771,5,5
+TR-00000218,Imola Historic Guesthouse,209.97,44.292813,11.657203,1,2
+TR-00000221,Residence Inn Toride at Riverfront,48.97,35.889445,140.095320,3,3
+TR-00000223,Bright Bungalow Near Ōta,239.38,35.545003,139.723976,2,1
+TR-00000228,Sheraton Ibarra at Arts Quarter,66.04,0.349496,-77.918339,5,1
+TR-00000231,Historic Sha Tin Studio with Balcony Views,56.43,22.377637,114.184046,1,2
+TR-00000232,Downtown Condo Near Sioux Falls,177.25,43.109312,-96.845656,2,1
+TR-00000236,Marriott Aflou at Arts Quarter,193.26,34.384481,1.861817,3,4
+TR-00000237,Marriott Montes Claros at Riverfront,303.67,-16.297988,-43.671211,5,5
+TR-00000238,Sunny Townhouse Near Singrauli,489.45,24.060613,82.729645,1,2
+TR-00000241,Quiet Apartment Near Circoiscrizione V,159.55,45.105561,7.655326,5,4
+TR-00000254,Elegant Villa Near Chula Vista,219.07,32.638475,-117.083650,1,1
+TR-00000256,Seaside Rāghogarh Loft with City Center,204.39,24.392442,77.150166,3,1
+TR-00000262,Cozy Townhouse Near Korolev,407.17,55.913123,37.816455,2,1
+TR-00000266,Tubarão Penthouse with Walk to Restaurants,92.26,-28.530138,-49.030215,2,3
+TR-00000269,Sheraton Mīthepur at University District,232.17,28.497832,77.324845,4,2
+TR-00000271,Mangai Townhouse with Hot Tub,186.72,-3.795818,19.590540,1,2
+TR-00000277,Irvine Contemporary Condo,241.32,33.638889,-117.815556,3,4
+TR-00000278,Bright Rossendale Cabin - Kitchenette,101.10,53.699642,-2.265599,1,1
+TR-00000285,Elegant Polatlı Cabin with Kitchenette,103.64,39.765181,32.310846,1,1
+TR-00000287,Seremban 2 Modern Bungalow,117.95,2.683242,101.889048,4,4
+TR-00000289,Hilton Grahamstown at Bell Rock,356.28,-33.263240,26.653782,3,2
+TR-00000290,Downtown Suceava Loft - Walk to Restaurants,495.02,47.759891,26.227611,1,2
+TR-00000292,Igbara-Odo Contemporary Condo,366.17,7.442156,5.093132,2,2
+TR-00000294,Uberlândia Bright Resort,886.85,-19.027302,-48.272134,4,3
+TR-00000296,Lorca Resort with Quiet Neighborhood,484.37,37.762890,-1.931439,1,2
+TR-00000298,Sunny Lakewood Villa - City Center,116.86,33.849033,-118.125995,3,1
+TR-00000300,Hyatt Montpellier at Harbor View,53.58,43.644405,4.003273,4,3
+TR-00000301,Dezhou Modern Townhouse,224.05,37.394386,116.388358,4,1
+TR-00000304,Gudivāda Cabin with Private Pool,346.75,16.314669,81.044929,2,1
+TR-00000305,Downtown Morvi Suite - Rooftop Terrace,214.90,23.017775,70.616490,1,1
+TR-00000306,Mbaké Quiet Bungalow,850.56,14.793766,-15.900192,4,4
+TR-00000307,Luxury Petropavl Condo - Great Views,107.86,54.730660,69.501859,2,1
+TR-00000309,Bethlehem Condo with Workspace Ready,162.79,40.599815,-75.345404,2,3
+TR-00000310,Sheraton Okegawa at Riverfront,172.55,36.000204,139.542152,1,2
+TR-00000311,Fairfield Quiet Resort,99.00,38.258193,-122.067542,2,2
+TR-00000313,Saint Paul Quiet Loft,218.14,44.959436,-93.066393,2,2
+TR-00000316,Downtown Dosquebradas Studio - Resort Amenities,839.21,4.828187,-75.676156,6,5
+TR-00000322,Orizaba Bright Apartment,149.74,18.894988,-97.089523,4,5
+TR-00000325,Seaside Qiongshan Loft - Family Friendly,321.36,20.009227,110.357034,3,1
+TR-00000327,Historic Hamma Bouziane Loft with City Center,148.83,36.432149,6.589557,1,2
+TR-00000331,Tōgane Loft with Near Transit,302.74,35.530037,140.345700,3,2
+TR-00000332,Hilton Bégoua at Main Street,82.42,4.470993,18.519672,3,4
+TR-00000338,Boutique Suite Near Shangkou,177.93,36.950410,118.882638,3,1
+TR-00000339,Downtown Severodvinsk Condo with Near Transit,109.44,64.613147,39.856940,2,1
+TR-00000340,Sheraton Tottori-shi at Times Square,316.80,35.478774,134.407839,6,5
+TR-00000346,Sheraton Celina at Times Square,381.07,33.281993,-96.782483,2,2
+TR-00000348,Hyatt Salé Al Jadida at Bell Rock,307.47,33.999864,-6.745420,3,1
+TR-00000349,Sheraton Chennai at Arts Quarter,269.73,13.112913,80.258727,2,2
+TR-00000354,Bright Hamilton Suite - Workspace Ready,215.96,39.517185,-84.585194,4,4
+TR-00000356,Kotido Boutique Studio,232.03,3.324211,34.286747,1,1
+TR-00000357,Modern Resort Near Skardu,1035.82,35.329171,75.792432,2,2
+TR-00000371,Residence Inn Beni Mered at Main Street,769.19,36.513323,2.883770,2,1
+TR-00000372,Holiday Inn Millcreek at Riverfront,111.32,40.692071,-111.892395,1,2
+TR-00000373,Seaside Guesthouse Near Xiuyan,176.49,40.263814,123.337465,1,2
+TR-00000376,Downtown Highlands Ranch Cabin with Free Parking,275.87,39.524064,-104.947034,6,2
+TR-00000379,Boutique La Seyne-sur-Mer Cottage with Balcony Views,176.65,43.103406,5.892428,4,5
+TR-00000384,Boutique Kovel Bungalow with Balcony Views,203.54,51.347939,24.956034,2,1
+TR-00000386,Holiday Inn Markham at Main Street,120.34,43.904449,-79.285209,1,2
+TR-00000387,Luxury Jinsha Loft - Resort Amenities,61.37,32.065556,121.092753,2,1
+TR-00000388,Chanduasi Stylish Cabin,461.38,28.467160,78.720732,3,3
+TR-00000393,Fazenda Rio Grande Seaside Townhouse,80.68,-25.683993,-49.320197,4,2
+TR-00000394,Luxury Al Qaţīf Villa with Workspace Ready,198.79,26.569806,50.003460,3,2
+TR-00000396,Tempe Junction Stylish Penthouse,61.26,33.403441,-111.941309,3,4
+TR-00000401,Hunedoara Cottage with Walk to Restaurants,87.46,45.764849,22.938652,3,3
+TR-00000406,Bright Penthouse Near Valencia,149.92,34.434481,-118.621039,2,1
+TR-00000408,Historic Al Marj Condo with City Center,251.55,32.376068,20.822334,3,1
+TR-00000413,Sheraton Biu at Central Park,208.63,10.807855,11.786402,2,3
+TR-00000414,Residence Inn Bắc Ninh at Times Square,95.96,21.195622,106.080078,2,1
+TR-00000415,Downtown Shakhty Loft with Private Pool,103.56,47.767456,40.142851,3,3
+TR-00000418,Downtown Sokoto Apartment with Garden Patio,69.20,12.775483,5.127316,2,3
+TR-00000419,Hitachi-Naka Suite with Resort Amenities,88.90,36.401136,140.534202,3,2
+TR-00000420,Miyang Historic Guesthouse,244.94,24.366827,103.351415,3,4
+TR-00000422,Quiet Guesthouse Near Botucatu,62.00,-22.792528,-48.558870,2,1
+TR-00000424,Cozy Kwail-ŭp Studio with Free Parking,243.94,38.415676,125.009781,2,1
+TR-00000435,Yaxing Charming Penthouse,188.06,19.489306,109.297608,3,2
+TR-00000440,Sheraton Baiyin at Times Square,357.97,36.543161,104.204856,5,5
+TR-00000442,Hilton Kafr ad Dawwār at Central Park,201.08,31.063098,30.127048,3,3
+TR-00000446,Historic Cyberjaya Studio - Family Friendly,245.58,2.890249,101.674086,1,1
+TR-00000450,Holiday Inn Lingao at Times Square,140.52,19.925253,109.720725,3,2
+TR-00000455,Residence Inn Lincoln Park at Arts Quarter,87.20,41.921885,-87.648219,2,3
+TR-00000457,Quiet Curepipe Studio with Hot Tub,132.13,-20.312561,57.515956,1,1
+TR-00000458,Downtown East Independence Penthouse - Near Transit,191.77,39.114515,-94.355150,3,1
+TR-00000460,Spacious Hengbei Apartment - Private Pool,75.01,23.901465,115.738118,2,3
+TR-00000463,Yangshuo Apartment with Garden Patio,53.77,24.950123,110.352590,2,1
+TR-00000465,Modern Kākināda Penthouse with Workspace Ready,394.86,16.982383,82.388471,2,3
+TR-00000467,Downtown Condo Near Cuauhtémoc,126.49,28.283333,-106.936475,2,3
+TR-00000471,Haiphong Downtown Studio,162.29,20.852197,106.713500,4,4
+TR-00000472,Stylish Nasimshahr Townhouse with Hot Tub,195.41,35.556179,51.159862,3,1
+TR-00000473,Residence Inn Seversk at Times Square,47.50,56.574864,84.873312,1,2
+TR-00000475,Al Qanāţir al Khayrīyah Seaside Townhouse,111.65,30.193981,31.120420,1,2
+TR-00000476,Hilton Lianyuan at Main Street,403.84,27.632029,111.587494,1,2
+TR-00000480,Kasihan Downtown Loft,163.84,-7.819693,110.334470,2,1
+TR-00000482,Rapid City Cottage with Balcony Views,60.19,44.165566,-102.827570,2,1
+TR-00000483,Cozy Kanaker-Zeytun Guesthouse with Resort Amenities,126.68,40.220999,44.547231,1,2
+TR-00000488,Boutique Mīnāb Bungalow with Private Pool,106.87,27.393959,57.047382,2,2
+TR-00000490,Lorena Charming Villa,464.09,-22.750298,-45.158047,2,2
+TR-00000491,Modern Vryheid Studio - Walk to Restaurants,476.56,-27.880975,30.785528,3,4
+TR-00000494,Chengtangcun Suite with City Center,706.20,35.056443,117.196447,3,4
+TR-00000498,Bright Guliston Studio - Hot Tub,54.05,40.575711,68.856997,3,1
+TR-00000507,Charming Guesthouse Near Parys,300.92,-26.978123,27.561313,1,1
+TR-00000508,Elegant Resende Villa - Garden Patio,145.32,-22.582285,-44.401246,1,2
+TR-00000510,Neuss Elegant Villa,479.60,51.185526,6.669679,4,5
+TR-00000514,Wuyang Condo with Great Views,55.16,31.947356,116.223327,1,1
+TR-00000520,Bright Townhouse Near Kulai,283.59,1.653696,103.601971,3,4
+TR-00000526,Standerton Sunny Resort,245.73,-27.084878,29.216845,2,2
+TR-00000528,Downtown Villa Near Takayama,107.82,35.996404,137.193891,2,3
+TR-00000532,Historic Penthouse Near Kafrul,61.66,23.797099,90.373506,5,1
+TR-00000534,Marriott Rufisque at Market Square,372.64,14.712381,-17.269015,4,4
+TR-00000536,La Libertad Stylish Cottage,194.15,-1.936058,-80.882208,1,1
+TR-00000537,Historic Biên Hòa Cabin with Hot Tub,716.97,10.947486,106.804368,3,3
+TR-00000540,Iguala de la Independencia Historic Apartment,72.09,18.129465,-99.778511,1,2
+TR-00000547,Marriott Indore at Main Street,104.57,22.708245,75.825846,4,3
+TR-00000550,Charming Damietta Townhouse with City Center,227.66,31.326830,31.803298,4,5
+TR-00000551,Residence Inn Pendang at Arts Quarter,428.83,6.058642,100.487613,5,4
+TR-00000552,Upington Contemporary Guesthouse,385.61,-28.078193,21.287512,3,2
+TR-00000553,Elegant Bāzār-e Yakāwlang Loft with Walk to Restaurants,335.93,34.969356,66.933454,2,3
+TR-00000557,Madhyamgram Luxury Resort,621.74,22.681741,88.441035,3,2
+TR-00000561,Boutique Āreka Studio with Free Parking,73.00,7.124498,37.656036,4,1
+TR-00000565,Wushan Luxury Studio,199.29,34.714840,104.840492,3,2
+TR-00000568,Pleven Condo with Rooftop Terrace,805.38,43.448381,24.221264,1,2
+TR-00000575,Icheon-si Luxury Guesthouse,402.46,37.255132,127.436043,3,1
+TR-00000577,Bariadi Penthouse with Family Friendly,79.68,-2.817752,34.036795,1,1
+TR-00000579,Boutique Tsuchiura Cabin with Near Transit,110.40,36.111264,140.211740,3,4
+TR-00000582,Longjiang Resort with City Center,72.91,47.453946,123.167700,3,1
+TR-00000585,Historic Kerman Villa with Great Views,101.50,30.264962,56.910811,4,5
+TR-00000587,Nagari Quiet Cabin,190.60,13.251618,79.625427,2,3
+TR-00000591,Spacious Chirmiri Cottage with Rooftop Terrace,381.27,23.419085,82.039673,3,3
+TR-00000592,Osijek Elegant Townhouse,60.37,45.393609,18.439346,1,2
+TR-00000594,Biryulëvo Zapadnoye Condo with Kitchenette,162.03,55.595497,37.638502,1,2
+TR-00000600,Charming Loft Near Montreuil,68.57,48.857976,2.438041,1,1
+TR-00000605,Contemporary Condo Near Ilagan,260.19,17.102442,121.934059,2,1
+TR-00000606,Granada Penthouse with Great Views,195.50,11.977411,-85.906772,2,1
+TR-00000609,Historic Townhouse Near Nagar Naluākot,101.57,24.086659,90.826164,5,2
+TR-00000612,Belford Roxo Resort with City Center,368.90,-22.753767,-43.383492,4,4
+TR-00000615,Shikokuchūō Contemporary Villa,358.85,33.978117,133.496090,6,3
+TR-00000617,Spacious Villa Near Neumünster,123.23,54.136121,9.966162,3,4
+TR-00000620,Kamyanets-Podilskyi Modern Apartment,77.13,48.777808,26.479168,4,4
+TR-00000621,Modern Limbe Penthouse with Kitchenette,54.21,4.035914,9.228051,3,2
+TR-00000623,Charming São José dos Campos Villa - Kitchenette,81.60,-23.216858,-45.877940,3,2
+TR-00000625,Bossier City Seaside Villa,56.08,32.514918,-93.737537,2,3
+TR-00000629,Jorhat Villa with Near Transit,116.25,26.743599,94.140598,4,4
+TR-00000630,Holiday Inn San Francisco at Central Park,1042.57,8.557911,125.966295,1,1
+TR-00000631,Formosa Villa with Near Transit,50.28,-25.970043,-58.370011,3,1
+TR-00000632,Marriott Teluknaga at Main Street,55.54,-6.121584,106.615921,1,2
+TR-00000636,Shangyu Cottage with City Center,111.22,30.029662,120.873099,4,2
+TR-00000642,Hyatt Bognor Regis at Bell Rock,143.88,50.746600,-0.727916,1,1
+TR-00000644,Stylish Resort Near Sanya,626.49,18.270281,109.696848,4,5
+TR-00000655,Hilton Brussels at Central Park,194.38,50.859161,4.352432,2,2
+TR-00000657,Iringa Guesthouse with Resort Amenities,107.12,-7.549755,35.435768,1,2
+TR-00000660,Nani Daman Quiet Loft,45.05,20.393695,72.799229,1,2
+TR-00000661,Downtown Burhānpur Loft - Private Pool,176.88,21.192708,76.283045,2,1
+TR-00000662,Modern Durham Penthouse with Quiet Neighborhood,71.81,36.003762,-78.811250,3,4
+TR-00000664,Spacious Fünfhaus Loft - Kitchenette,77.45,48.196928,16.309030,3,4
+TR-00000669,Bright Pirituba Apartment - Balcony Views,222.78,-23.498293,-46.734355,3,3
+TR-00000670,Chuhar Kana Downtown Studio,103.38,31.688285,73.742323,5,5
+TR-00000671,Shahrak-e Pardīsān Sunny Loft,204.23,34.591280,50.777046,2,1
+TR-00000674,Māhdāsht Apartment with Resort Amenities,223.01,35.766391,50.778864,1,1
+TR-00000677,Residence Inn Hefei at Market Square,160.68,32.057372,117.486253,5,1
+TR-00000681,Elegant Guesthouse Near Apomu,67.16,7.358203,4.183191,1,2
+TR-00000682,Catamarca Condo with Resort Amenities,203.64,-28.346244,-65.650913,4,1
+TR-00000683,Stylish Bungalow Near Maxixe,124.79,-23.871963,35.346050,4,2
+TR-00000689,Worcester Townhouse with Resort Amenities,324.13,52.205331,-2.254423,3,1
+TR-00000691,Elegant Reading Condo with Hot Tub,75.35,51.502846,-0.971347,2,1
+TR-00000694,Hilton Port Louis at Central Park,79.92,-20.144648,57.472181,1,1
+TR-00000696,Cozy Piedecuesta Townhouse with Family Friendly,248.96,6.961907,-73.079714,3,2
+TR-00000697,Buraydah Resort with Great Views,188.88,26.250950,44.066167,2,1
+TR-00000699,Laizhou Charming Apartment,720.42,37.082592,119.945324,3,3
+TR-00000713,Kasulu Contemporary Bungalow,160.78,-4.433039,30.322059,1,1
+TR-00000714,Residence Inn Troitsk at Arts Quarter,271.57,54.401754,61.672459,1,1
+TR-00000718,Contemporary Waterfront Communities-The Island Guesthouse - Hot Tub,48.75,43.622145,-79.396671,2,2
+TR-00000721,Arapiraca Boutique Suite,998.04,-9.761883,-36.615946,3,2
+TR-00000731,Springdale Boutique Villa,375.25,36.204560,-94.109676,2,2
+TR-00000732,Yuen Long San Hui Bright Cottage,105.08,22.438850,114.037756,5,4
+TR-00000734,Seaside Shājāpur Bungalow - Private Pool,104.09,23.559856,76.172986,4,2
+TR-00000739,Niigata Quiet Apartment,207.26,37.953440,138.998134,4,4
+TR-00000743,Modern Apartment Near Modiin Ilit,153.03,31.948786,35.028256,5,2
+TR-00000744,Shajing Loft with Resort Amenities,243.61,22.736966,113.826828,2,2
+TR-00000745,Hyatt Ochakovo-Matveyevskoye at Times Square,184.81,55.674694,37.435297,3,2
+TR-00000748,Holiday Inn Dondo at Riverfront,438.95,-19.539122,34.767583,4,3
+TR-00000749,Kalaburagi Quiet Cabin,347.93,17.479486,76.718909,1,2
+TR-00000750,Cozy Denver Townhouse with Quiet Neighborhood,486.01,39.732430,-104.970068,3,1
+TR-00000753,Bunamwaya Contemporary Villa,80.47,0.268003,32.565683,3,2
+TR-00000754,Quiet Tshela Penthouse - Rooftop Terrace,214.96,-4.892088,12.703968,1,1
+TR-00000758,Flower Mound Guesthouse with Kitchenette,106.70,33.051375,-97.097291,4,3
+TR-00000765,Vellore Elegant Cabin,366.24,12.946537,79.208037,4,5
+TR-00000769,Holiday Inn Cai Lậy at Main Street,195.61,10.379992,106.091506,3,4
+TR-00000773,Boutique Cabin Near Alkmaar,100.37,52.649145,4.766087,1,2
+TR-00000774,Pathein Spacious Townhouse,74.89,16.604877,94.846143,6,1
+TR-00000775,Spacious Santiago Loft - Garden Patio,102.83,-33.458295,-70.642068,5,3
+TR-00000779,Luxury Yunlong Apartment with Walk to Restaurants,242.09,34.256377,117.270309,1,2
+TR-00000784,Sunny Shikarpur Condo with Free Parking,122.96,28.059531,68.642701,3,1
+TR-00000791,Aurora Loft with Free Parking,256.68,41.726358,-88.343896,2,2
+TR-00000792,Holiday Inn Guará at Central Park,50.90,-15.825255,-47.961866,4,1
+TR-00000795,San Luis Potosí Apartment with Resort Amenities,482.71,22.137995,-100.985538,2,3
+TR-00000799,Marriott Carpina at Bell Rock,172.24,-7.847998,-35.309192,1,2
+TR-00000800,Newton Villa with Private Pool,821.26,42.318540,-71.208418,2,1
+TR-00000802,Cozy Penthouse Near Coquimbo,101.01,-29.985020,-71.317347,2,1
+TR-00000804,Boutique Carora Condo - Workspace Ready,211.89,10.273589,-70.155903,2,3
+TR-00000807,Delft Townhouse with Walk to Restaurants,148.57,51.979243,4.348678,2,2
+TR-00000812,Hyatt Dessau at Old Town,368.24,51.948848,12.369296,3,1
+TR-00000814,Marriott Karawang at Market Square,66.43,-6.363035,107.318528,1,1
+TR-00000816,Kēng Tung Loft with Free Parking,96.87,21.574243,100.034005,2,2
+TR-00000823,Contemporary Maozhou Loft with City Center,193.62,22.760863,113.810327,1,1
+TR-00000824,Bright Libreville Studio with Kitchenette,155.79,0.368289,9.477349,1,1
+TR-00000827,Luxury Circoiscrizione IV Cabin with Rooftop Terrace,477.97,45.076338,7.631970,5,2
+TR-00000828,Holiday Inn Petrogradka at Bell Rock,108.59,59.954881,30.305590,2,1
+TR-00000829,Charming Condo Near Budapest IV. kerület,142.48,47.564566,19.090369,2,1
+TR-00000830,Quiet Assiut Studio - Balcony Views,698.81,27.145905,31.166868,5,3
+TR-00000834,Dorsten Cabin with Walk to Restaurants,301.60,51.669002,6.955801,3,2
+TR-00000835,Spacious Playa del Carmen Studio with Workspace Ready,110.51,20.592979,-87.090435,2,2
+TR-00000836,Sagamihara Sunny Guesthouse,123.63,35.542451,139.227047,4,4
+TR-00000844,Como Villa with Hot Tub,67.54,45.853875,9.088269,3,1
+TR-00000845,Charming Orem Guesthouse - City Center,51.05,40.268028,-111.710018,3,1
+TR-00000846,Luxury Buhe Studio with Rooftop Terrace,74.36,30.316528,112.241041,1,2
+TR-00000850,Modern Angono Resort - Hot Tub,227.23,14.527033,121.142790,1,1
+TR-00000853,Holiday Inn Gweru at Main Street,433.47,-19.642244,29.932898,2,1
+TR-00000856,Bāndarban Elegant Cabin,1181.37,22.040288,92.251919,3,1
+TR-00000857,Elegant Bohuniya Condo with City Center,173.31,50.257347,28.626850,5,5
+TR-00000861,Charming Suite Near Dagupan,226.24,16.053026,120.327646,4,2
+TR-00000864,Panalanoy Elegant Suite,134.63,11.248163,125.011250,2,2
+TR-00000866,Charming Townhouse Near Curicó,114.19,-35.060082,-71.107325,1,1
+TR-00000867,Contemporary Lod Cabin - Balcony Views,369.32,31.949034,34.879626,1,2
+TR-00000868,Historic Hirnytskyi Loft - City Center,108.62,48.019072,37.966681,3,3
+TR-00000873,Elegant Guesthouse Near Avtozavodskyi,213.08,49.108068,33.419999,1,2
+TR-00000876,South San Francisco Luxury Apartment,48.58,37.637207,-122.404732,3,1
+TR-00000878,Downtown Sant Andreu Cottage - Walk to Restaurants,240.23,41.443066,2.189280,1,2
+TR-00000884,Seaside Miyakonojō Loft - Family Friendly,134.41,31.784430,130.960060,3,4
+TR-00000887,Spokane Valley Sunny Suite,135.64,47.715681,-117.286865,1,1
+TR-00000888,Boutique Loft Near Mahilyow,75.78,53.935765,30.378462,6,1
+TR-00000890,Charming Minyā al Qamḩ Loft - Resort Amenities,241.30,30.507215,31.318070,2,1
+TR-00000894,Downtown Apartment Near Erlangen,53.33,49.613000,10.983278,4,4
+TR-00000896,Siirt Suite with Quiet Neighborhood,103.28,37.803918,42.030653,2,1
+TR-00000897,Elegant Yaroslavl Villa with Rooftop Terrace,146.24,57.745883,39.700011,2,3
+TR-00000912,Matuga Cozy Villa,296.30,-4.199986,39.623441,5,5
+TR-00000913,Al Khārjah Cozy Condo,152.48,25.464465,30.495896,6,5
+TR-00000920,Quiet Kameoka Studio - Workspace Ready,213.37,35.030541,135.626338,3,4
+TR-00000921,Spacious Qaraçuxur Cabin - Near Transit,104.16,40.390744,49.969621,5,4
+TR-00000925,Downtown Petrozavodsk Guesthouse - Resort Amenities,249.96,61.971900,34.519845,2,3
+TR-00000930,Laval Seaside Penthouse,201.73,45.577495,-73.682820,3,3
+TR-00000931,Aylesbury Historic Bungalow,322.78,51.754715,-0.747090,1,1
+TR-00000932,Sheraton Kryukiv at Arts Quarter,1024.33,49.038803,33.427382,1,1
+TR-00000935,Modern Wałbrzych Apartment - Kitchenette,796.82,50.874948,16.230822,3,1
+TR-00000937,Elegant La Serena Resort - Garden Patio,118.66,-29.884507,-71.283728,3,3
+TR-00000940,Spacious Suite Near Bāneh,50.38,36.077015,45.771330,3,2
+TR-00000941,Luxury Kenge Villa - Free Parking,477.66,-5.831864,13.728571,4,4
+TR-00000944,Elegant Burdur Penthouse - Hot Tub,435.35,37.664972,30.375578,4,1
+TR-00000945,Spacious New Britain Resort with Walk to Restaurants,221.43,41.684218,-72.813041,3,1
+TR-00000949,Boutique Puerto Padre Bungalow - Rooftop Terrace,437.89,21.097337,-76.630362,2,1
+TR-00000952,Holiday Inn Zyablikovo at Market Square,493.74,55.617089,37.757249,2,2
+TR-00000959,Akademicheskoe Seaside Townhouse,59.44,60.008902,30.387050,2,2
+TR-00000961,Sunny Bend Studio - Quiet Neighborhood,124.85,44.053982,-121.637583,3,1
+TR-00000967,Chelmsford Cottage with Kitchenette,727.46,51.680186,0.539615,3,3
+TR-00000974,Spacious Borisoglebsk Cottage with Garden Patio,196.37,51.322993,42.206919,4,2
+TR-00000981,Seaside Studio Near Ambarawa,116.27,-7.225619,110.375574,3,2
+TR-00000983,Quiet Ezeiza Suite with Private Pool,221.28,-34.807990,-58.555500,5,2
+TR-00000985,Marriott Hikone at Main Street,140.84,35.247410,136.240952,1,1
+TR-00000986,Paya Terubong Guesthouse with Workspace Ready,390.02,5.383533,100.294235,3,1
+TR-00000987,Contemporary Resort Near Kansas City,174.82,39.121594,-94.622280,6,5
+TR-00000988,Awsīm Historic Guesthouse,113.62,30.107232,31.148374,5,3
+TR-00000989,Contemporary Villa Near Stockton,342.81,37.927610,-121.364037,3,1
+TR-00001002,Maran Elegant Resort,436.03,3.347575,102.908269,1,2
+TR-00001003,Charming Duekoué Villa - Resort Amenities,202.48,6.682570,-7.415967,1,2
+TR-00001006,Shuangyashan Suite with City Center,78.94,46.697256,131.080365,3,4
+TR-00001009,Koutiala Historic Condo,364.40,12.383413,-5.239945,5,4
+TR-00001014,Boutique Kissimmee Loft with Balcony Views,57.20,28.387222,-81.366776,3,2
+TR-00001015,Quiet Shima Loft with Near Transit,199.69,29.007717,105.893452,2,3
+TR-00001026,Historic Studio Near Potchefstroom,325.73,-26.797004,27.076923,2,2
+TR-00001028,Hyatt Ītāy al Bārūd at Harbor View,176.35,30.892033,30.700291,1,2
+TR-00001033,Downtown Tailândia Condo with Resort Amenities,70.02,-3.142484,-49.209102,2,1
+TR-00001039,Moema Charming Loft,89.79,-23.586364,-46.661670,3,2
+TR-00001052,Sunny Phan Thiết Loft - Great Views,898.48,10.914275,108.038446,1,1
+TR-00001053,Downtown Yan’an Loft - Kitchenette,232.94,36.562609,109.429416,1,2
+TR-00001054,Algueirão Charming Condo,150.96,38.784966,-9.349788,6,3
+TR-00001056,Magalang Historic Condo,1079.71,15.210983,120.691808,1,1
+TR-00001058,Seaside Palakkad Cabin - Kitchenette,108.71,10.922391,76.653293,1,1
+TR-00001061,Boutique Cottage Near Tongshan,278.42,34.173440,117.113990,5,2
+TR-00001062,Elegant Pyin Oo Lwin Condo - Private Pool,121.82,21.917766,96.349212,3,3
+TR-00001063,Sheraton Saint Peters at Old Town,229.33,51.368292,1.410407,3,1
+TR-00001067,Elegant Zhongshan Loft - Rooftop Terrace,451.36,22.525871,113.380052,6,5
+TR-00001072,Holiday Inn Hatsukaichi at Main Street,345.78,34.333606,132.360317,2,1
+TR-00001073,Quiet Cẩm Phả Mines Resort - Rooftop Terrace,283.35,21.023565,107.294551,3,2
+TR-00001075,Hilton Berlin at Arts Quarter,447.72,52.521675,13.411060,2,1
+TR-00001078,Modern Condo Near Zhongshan,145.62,22.521691,113.380439,4,4
+TR-00001079,Santa Catarina Elegant Resort,310.23,25.694502,-100.440953,2,1
+TR-00001081,Boutique Siliguri Suite - Family Friendly,98.10,26.737963,88.355619,4,2
+TR-00001082,Contemporary Resort Near Tarime,908.82,-1.400230,34.398530,2,2
+TR-00001083,Viamão Elegant Penthouse,302.21,-30.093722,-51.027969,3,2
+TR-00001084,Bright Rotorua Condo with Rooftop Terrace,134.15,-38.040465,176.329504,3,3
+TR-00001086,Warwick Bungalow with Quiet Neighborhood,67.64,41.705211,-71.447106,5,4
+TR-00001087,Contemporary Studio Near Phoenix,333.56,33.465415,-112.045062,2,2
+TR-00001088,Downtown Resort Near Bonn,351.99,50.714356,7.063966,2,2
+TR-00001089,Holiday Inn Amritsar at Main Street,85.85,31.569675,74.803739,1,1
+TR-00001093,Marriott Bang Sue at Central Park,294.90,13.815472,100.523381,1,2
+TR-00001096,Holiday Inn Bilimora at Bell Rock,118.59,20.798824,73.009940,2,1
+TR-00001106,Bright Komae Resort with Hot Tub,115.20,35.633262,139.572703,3,1
+TR-00001109,Charming Bukit Jalil Guesthouse - Free Parking,399.26,3.045605,101.669584,5,1
+TR-00001113,Kumagaya Modern Apartment,364.74,36.123450,139.376345,2,2
+TR-00001116,Eniwa Loft with Hot Tub,475.53,42.924199,141.553839,2,1
+TR-00001118,Picheng Cottage with Kitchenette,77.21,34.470023,117.985246,6,1
+TR-00001119,Quiet Jishui Cabin with Near Transit,75.38,33.707603,115.347143,6,3
+TR-00001124,Marriott Xo‘jayli Shahri at Main Street,47.11,42.411827,59.394206,2,1
+TR-00001127,Shiraz Modern Resort,171.38,29.688092,52.584034,5,2
+TR-00001138,West Covina Contemporary Villa,125.65,34.072702,-117.932166,3,3
+TR-00001140,Tulangan Utara Apartment with Workspace Ready,386.78,-7.496117,112.637173,1,2
+TR-00001146,Ust’-Ilimsk Cabin with Walk to Restaurants,93.81,57.561757,102.186195,2,1
+TR-00001151,Luxury Zoucheng Cabin with Kitchenette,121.30,35.380705,117.010175,6,1
+TR-00001154,Charming Liuku Cabin - Family Friendly,312.18,25.851615,98.855687,1,2
+TR-00001157,Elegant Kenitra Loft - Hot Tub,295.54,34.171081,-6.673298,1,1
+TR-00001159,Cozy Fazilka Studio with Free Parking,428.22,30.470709,74.075439,3,1
+TR-00001160,Charming Chom Thong Bungalow - Family Friendly,345.81,13.670849,100.475132,5,5
+TR-00001161,Baubau Villa with Private Pool,51.03,-5.436755,122.855426,2,2
+TR-00001167,Contemporary Atlanta Studio with Resort Amenities,189.19,33.775772,-84.328879,2,2
+TR-00001169,Siegen Townhouse with Family Friendly,152.74,50.730353,7.911887,2,2
+TR-00001171,Bella Vista Stylish Condo,187.23,-34.575740,-58.696092,2,1
+TR-00001180,Seaside Porto Alegre Apartment - Great Views,110.02,-30.028772,-51.242016,2,2
+TR-00001183,Sunny Tissemsilt Townhouse - Family Friendly,71.38,35.683186,1.858876,3,1
+TR-00001187,Charming Tailai Condo with Free Parking,72.39,46.575618,123.411869,2,3
+TR-00001190,Shulyavka Guesthouse with Kitchenette,67.77,50.452917,30.457171,4,4
+TR-00001193,Kanchanaburi Boutique Suite,1086.86,13.910408,99.483097,1,2
+TR-00001194,Luxury Huế Studio - Family Friendly,54.40,16.478600,107.590982,2,2
+TR-00001198,Pulivendla Stylish Studio,423.49,14.557135,78.131367,2,3
+TR-00001199,Boutique Villa Near Garut,289.01,-7.299293,108.012752,2,1
+TR-00001203,Kisilevsk Charming Guesthouse,267.62,53.997278,86.644808,1,2
+TR-00001204,Solingen Bright Studio,1038.98,51.149546,7.106293,2,3
+TR-00001205,Seaside Cottage Near Monterrey,48.33,25.706612,-100.324558,2,3
+TR-00001209,Spacious Oleksiyivka Villa - Balcony Views,48.73,50.053429,36.186735,4,2
+TR-00001214,Downtown Guesthouse Near Longnan,112.45,33.530155,105.129189,5,1
+TR-00001216,Xizhi Modern Guesthouse,231.79,25.069916,121.662267,1,2
+TR-00001217,Downtown Townhouse Near Mahesāna,125.47,23.665370,72.454377,3,4
+TR-00001220,Ligezhuang Elegant Cottage,60.08,36.380186,120.148294,4,4
+TR-00001232,Modern Anantapur Studio - Kitchenette,257.65,14.793324,77.545807,2,3
+TR-00001236,Bright Nīmbāhera Studio - Walk to Restaurants,61.87,24.652573,74.613049,2,1
+TR-00001237,Elegant Avellaneda Loft with Rooftop Terrace,156.99,-34.656231,-58.368850,3,1
+TR-00001239,Bulawayo Cozy Studio,101.97,-20.073862,28.833241,2,3
+TR-00001240,Cozy Turbat Apartment - Free Parking,181.91,25.628236,62.666534,4,4
+TR-00001242,Sunny Broken Arrow Penthouse with Free Parking,193.76,35.975472,-95.850244,2,3
+TR-00001245,Bright Kluang Villa with Rooftop Terrace,88.08,1.863363,103.204647,2,1
+TR-00001249,Wuchang Stylish Loft,110.02,45.079799,127.123967,3,2
+TR-00001255,Itapevi Apartment with Quiet Neighborhood,112.21,-23.540786,-46.928305,4,5
+TR-00001257,Lhasa Resort with Free Parking,373.48,29.668437,91.111380,4,3
+TR-00001258,Sunny Gera Suite with Free Parking,219.11,50.902843,12.147549,3,3
+TR-00001270,Contemporary Hamakita Cabin - City Center,375.36,34.762997,137.745827,4,4
+TR-00001271,Lqoliaa Studio with Near Transit,997.88,30.315307,-9.459652,1,2
+TR-00001272,Luxury Oyan Townhouse - Great Views,113.27,8.006319,4.737861,3,1
+TR-00001273,Marriott Marāgheh at Market Square,246.23,35.742504,59.597591,3,3
+TR-00001275,Sunny Chhatarpur Villa with City Center,197.80,24.969460,79.483207,4,5
+TR-00001277,Inhulets Studio with Kitchenette,378.30,47.649256,33.182012,2,2
+TR-00001280,Itajaí Modern Villa,112.24,-26.913919,-48.654625,3,4
+TR-00001283,Bright Yangquan Guesthouse - Near Transit,143.78,37.793250,113.463126,5,4
+TR-00001286,Minami-Alps Downtown Villa,91.25,35.613699,138.458705,3,4
+TR-00001289,Spacious Chungju Guesthouse with Rooftop Terrace,104.04,37.132685,127.857586,2,3
+TR-00001294,São Roque Suite with Private Pool,246.88,-23.471687,-47.096409,2,3
+TR-00001295,Stylish Gebiley Resort with Workspace Ready,319.27,9.663668,43.594723,1,2
+TR-00001297,Quiet Magugpo Poblacion Cabin with Family Friendly,251.66,7.480144,125.836759,2,1
+TR-00001299,San Jose Sunny Studio,444.17,37.354041,-121.880430,4,3
+TR-00001301,Luxury Resort Near Jiawang,242.26,34.390832,117.371744,4,1
+TR-00001304,Elegant Singkawang Loft - Near Transit,236.86,0.888407,109.297826,1,2
+TR-00001311,Hilton Bhālswa Jahangirpur at Bell Rock,87.96,28.731908,77.162527,1,2
+TR-00001313,Contemporary Condo Near Cidade Ocidental,94.10,-16.135852,-47.914415,3,2
+TR-00001315,Seaside Shelby Villa with Kitchenette,45.56,42.646771,-83.012106,2,3
+TR-00001316,Tuguegarao Stylish Bungalow,182.18,17.610454,121.721072,3,2
+TR-00001317,Spacious Cabin Near Tsuyama,223.28,35.227403,134.139351,6,4
+TR-00001318,Historic Loft Near Labuan,183.79,5.437788,115.225484,3,4
+TR-00001325,Marseille 15 Apartment with Free Parking,1045.22,43.383959,5.343937,6,2
+TR-00001327,Bright Guesthouse Near Chosica,71.65,-12.058802,-76.692152,2,2
+TR-00001328,Stylish Resort Near Sector 6,367.28,44.421794,26.022787,1,2
+TR-00001330,Boutique Praga Południe Apartment with Walk to Restaurants,208.00,52.241035,21.089610,2,2
+TR-00001334,Sheraton České Budějovice at Times Square,824.79,48.703574,14.299063,2,2
+TR-00001336,Sheraton Ciudad de Villa de Álvarez at Old Town,394.71,19.278180,-103.748788,3,4
+TR-00001337,Stylish Villa Near El Dibir,204.66,11.787043,51.644092,2,3
+TR-00001343,Hilton Morón at Main Street,377.75,-34.654278,-58.613588,3,3
+TR-00001347,Hyatt Vespasiano at Arts Quarter,232.93,-19.698219,-43.934942,2,1
+TR-00001349,Contemporary Studio Near Tucuruvi,416.61,-23.471230,-46.601591,3,1
+TR-00001351,Cozy Townhouse Near Hòa Thành,593.17,11.290512,106.131725,2,3
+TR-00001355,Bright Cottage Near Seoul,117.35,37.540265,127.024663,3,4
+TR-00001356,Sheraton Lahore at Arts Quarter,52.74,31.530175,74.367027,2,3
+TR-00001358,Marriott Karonga at Riverfront,378.54,-10.098092,34.058295,1,1
+TR-00001359,Sunny Alamata Villa with Private Pool,257.50,12.333472,39.776953,3,2
+TR-00001364,Jagdalpur Modern Studio,59.65,19.028806,81.948823,3,2
+TR-00001365,Cozy Penthouse Near Imizu,244.95,36.731630,137.124906,1,2
+TR-00001366,Elegant Villa Near Lyon 03,59.13,45.759583,4.845619,1,1
+TR-00001368,Cozy Boryspil Guesthouse - Family Friendly,310.57,50.314299,31.007344,3,3
+TR-00001371,Bright Villa Near Marīvān,68.75,35.300000,45.964188,5,4
+TR-00001380,Seaside Bungalow Near San Luis,435.80,-33.335938,-66.096107,5,1
+TR-00001381,Quiet Pindiga Loft - Quiet Neighborhood,494.52,10.052927,10.925127,2,1
+TR-00001384,Residence Inn Tangerang at University District,141.64,-6.180841,106.632608,3,4
+TR-00001387,Disūq Apartment with Hot Tub,117.85,31.151520,30.642598,2,1
+TR-00001389,Marvdasht Loft with Near Transit,389.02,29.777614,52.756137,5,1
+TR-00001391,Sunny South Boston Villa - Rooftop Terrace,198.62,42.344420,-71.049030,2,1
+TR-00001392,Kulim Stylish Loft,163.38,5.353475,100.541954,4,2
+TR-00001397,Logan Square Boutique Resort,336.93,41.925265,-87.701794,3,3
+TR-00001402,Hyatt Lashio at Harbor View,452.06,23.080341,97.814928,2,3
+TR-00001406,Historic Santiago de Querétaro Suite with Quiet Neighborhood,209.06,20.616768,-100.392082,5,3
+TR-00001407,Sheraton Bergedorf at Market Square,74.77,53.510385,10.231790,5,5
+TR-00001410,Cozy Taboão da Serra Cabin - Workspace Ready,170.51,-23.616266,-46.801358,2,2
+TR-00001412,Pelotas Resort with Quiet Neighborhood,271.25,-31.763378,-52.468563,2,2
+TR-00001413,Tumxuk Spacious Penthouse,176.07,39.885131,79.389901,3,1
+TR-00001415,Peckham Downtown Condo,1116.09,51.471962,-0.069810,1,1
+TR-00001421,Ludhiana Bungalow with Family Friendly,53.83,30.967260,75.931788,3,1
+TR-00001423,Licheng Apartment with Kitchenette,476.17,31.388489,119.420821,4,2
+TR-00001429,Mpanda Seaside Cabin,155.04,-6.279925,31.281973,3,4
+TR-00001430,Historic Loft Near Chigasaki,68.89,35.334813,139.406258,2,2
+TR-00001435,Charming Katihar Cabin with Near Transit,682.94,25.489794,87.633238,2,2
+TR-00001440,Charming Isidro Casanova Resort with Balcony Views,56.38,-34.689122,-58.584565,1,2
+TR-00001445,Stylish Dachang Cottage - Free Parking,260.39,31.303848,121.423030,5,1
+TR-00001447,Cozy Cagayan de Oro Condo with Family Friendly,144.69,8.437686,124.749812,3,4
+TR-00001451,Sheraton Yongji at Bell Rock,115.28,34.858264,110.508716,2,1
+TR-00001452,San Lorenzo Elegant Villa,230.85,-25.337311,-57.513293,4,3
+TR-00001453,Sunny Palm Coast Guesthouse - Private Pool,93.68,29.479289,-81.077335,1,2
+TR-00001455,Downtown Olongapo Bungalow with Near Transit,105.14,14.835645,120.264511,1,2
+TR-00001456,Cozy Suite Near Voskresenka,117.64,50.489727,30.601075,4,2
+TR-00001457,Saint-Marc Townhouse with Family Friendly,278.73,19.189571,-72.753269,1,2
+TR-00001459,Boutique Apartment Near Ambanja,588.44,-13.547010,48.459016,1,1
+TR-00001470,Nong Khai Cottage with Great Views,189.22,17.918975,102.754406,5,5
+TR-00001474,Residence Inn Sunderland at Old Town,278.15,54.922542,-1.384492,2,3
+TR-00001477,Bright Townhouse Near Kuala Kubu Baharu,325.32,3.571284,101.667095,3,4
+TR-00001479,Elegant Kushiro Apartment - Great Views,312.83,43.100392,144.728873,2,3
+TR-00001481,Modern Seeb Penthouse - Kitchenette,256.92,23.682072,58.270859,4,4
+TR-00001482,Marriott Everett at Old Town,198.89,47.973285,-122.175631,4,4
+TR-00001483,Bright Longueuil Guesthouse - Walk to Restaurants,140.32,45.517468,-73.456303,5,4
+TR-00001488,Spacious Guesthouse Near Phu Quoc,115.06,10.251503,103.958966,6,5
+TR-00001489,Cozy Saijō Villa - Quiet Neighborhood,156.64,33.937413,133.199647,2,1
+TR-00001490,Spacious Qazvin Townhouse with Garden Patio,138.90,36.285464,50.023991,2,3
+TR-00001493,Paine Condo with Family Friendly,451.56,-33.798902,-70.749907,2,1
+TR-00001496,Charming Lampa Suite with Garden Patio,122.30,-33.276146,-70.920054,2,2
+TR-00001499,Modern Cidade Tiradentes Cabin with Quiet Neighborhood,121.08,-23.577352,-46.394990,2,1
+TR-00001501,Cozy Penthouse Near Rosetta,160.65,31.350640,30.378288,4,2
+TR-00001502,Holiday Inn Nanterre at Market Square,58.59,48.884254,2.208187,3,3
+TR-00001503,Quiet Fujieda Studio with Quiet Neighborhood,620.36,34.852109,138.270180,3,1
+TR-00001504,Residence Inn Winterthur at Old Town,319.55,47.486463,8.689527,4,1
+TR-00001505,Sheraton Caxias do Sul at Main Street,237.68,-29.172498,-51.177183,3,4
+TR-00001506,Quiet Cottage Near Dihok,93.90,36.837941,43.006002,4,3
+TR-00001507,Charming San Fernando Apartment - Garden Patio,120.41,15.016758,120.698141,3,3
+TR-00001508,Elegant Loft Near Singa,124.71,13.361979,33.795814,4,1
+TR-00001509,Spacious Chandigarh Cabin - Workspace Ready,73.41,30.729818,76.766786,1,2
+TR-00001510,Tohāna Resort with Kitchenette,273.24,29.652950,75.929944,2,1
+TR-00001511,Daska Kalan Downtown Cabin,211.23,32.353707,74.339094,2,3
+TR-00001512,Marriott Nashua at Bell Rock,242.57,42.800240,-71.531181,2,2
+TR-00001513,Historic Penthouse Near Magangué,325.58,9.305007,-74.964457,1,1
+TR-00001514,Riacho Fundo II Apartment with City Center,310.51,-15.903957,-48.041866,5,3
+TR-00001515,Dingzhou Luxury Apartment,61.03,38.491812,115.077445,6,4
+TR-00001516,Koratla Bungalow with Hot Tub,261.80,18.804579,78.686108,4,5
+TR-00001517,Stylish Bungalow Near Sewon,141.80,-7.889160,110.354981,3,3
+TR-00001518,Historic Changzheng Apartment with Rooftop Terrace,251.60,31.239953,121.369089,3,1
+TR-00001519,Godhra Elegant Cabin,144.49,22.759826,73.597099,2,1
+TR-00001520,Narsingdi Quiet Resort,209.92,23.882116,90.778412,4,2
+TR-00001521,Curitiba Guesthouse with Walk to Restaurants,226.77,-25.459337,-49.292401,3,2
+TR-00001522,Nnewi Bright Studio,184.97,6.032122,6.943319,3,4
+TR-00001523,Contemporary Manjeri Condo with City Center,172.09,11.136283,76.089369,3,2
+TR-00001524,Spacious Fort Collins Penthouse with Workspace Ready,139.97,40.581663,-105.016173,4,2
+TR-00001525,Elegant Sidon Cottage with Free Parking,134.18,33.550240,35.327429,4,1
+TR-00001526,Marriott Githunguri at University District,144.05,-1.006125,36.812606,3,3
+TR-00001527,Elegant Penthouse Near Gongheyong,73.77,22.762254,113.792766,4,2
+TR-00001528,Itu Bright Suite,232.23,-23.283569,-47.290725,3,4
+TR-00001529,Residence Inn Buduburam at Bell Rock,900.51,5.502764,-0.502579,3,1
+TR-00001530,Xiangxiang Downtown Townhouse,342.40,27.734264,112.595678,2,2
+TR-00001531,Historic Guesthouse Near Natore,75.18,24.378190,88.998938,1,2
+TR-00001532,Historic Studio Near Nāgarpur,213.26,23.996190,89.836380,3,4
+TR-00001533,Sunny Lyon 08 Guesthouse with Resort Amenities,225.10,45.727936,4.859393,2,3
+TR-00001534,Hilton Balombo at Times Square,119.33,-12.465592,14.896969,4,5
+TR-00001535,Modern Broomfield Resort - Kitchenette,355.70,39.907619,-105.124297,4,3
+TR-00001536,Elegant Korydallós Apartment with Hot Tub,490.38,37.990363,23.640556,4,2
+TR-00001537,Hyatt Shūnan at Market Square,205.40,34.091472,131.815606,2,3
+TR-00001538,Sankt Gallen Bungalow with Great Views,230.70,47.436559,9.415708,5,2
+TR-00001539,Bright Suite Near Ambarnath,454.10,19.209048,73.159601,2,2
+TR-00001540,Mushin Cottage with Garden Patio,94.93,6.536343,3.349298,2,2
+TR-00001541,Residence Inn Waterbury at Main Street,85.23,41.607646,-72.956138,1,1
+TR-00001542,Ben Guerir Townhouse with Near Transit,320.20,32.429222,-7.777318,1,1
+TR-00001543,Modern Mbarara Guesthouse - Rooftop Terrace,86.88,-0.610619,30.639680,5,3
+TR-00001544,İnegol Suite with Private Pool,62.33,40.087503,29.472861,2,2
+TR-00001545,Kolomna Spacious Cottage,140.87,54.989045,38.840662,3,4
+TR-00001546,Coyah Cozy Cottage,152.79,9.691828,-13.380384,4,5
+TR-00001547,Hyatt Brownsville at Market Square,177.68,40.665498,-73.914767,5,4
+TR-00001548,Sunny Apartment Near Ciudad Choluteca,991.44,13.038790,-87.165850,1,1
+TR-00001549,Hyatt Kaithal at Harbor View,337.80,29.722523,76.329721,2,2
+TR-00001550,Sheraton Ramenki at Central Park,221.62,55.707322,37.492899,2,1
+TR-00001551,Fāqūs Loft with Resort Amenities,103.89,30.756001,31.800466,3,4
+TR-00001552,Sarishābāri Historic Suite,282.81,24.811371,89.752215,3,1
+TR-00001553,Jersey City Stylish Villa,148.80,40.718285,-74.086552,2,3
+TR-00001554,Holiday Inn Gamboru at Harbor View,1114.69,12.467280,14.558400,4,2
+TR-00001555,Bright Bungalow Near Quthbullapur,132.34,17.519855,78.456260,4,3
+TR-00001556,Charming Panguíla Apartment with Near Transit,297.06,-8.696767,13.446827,2,1
+TR-00001557,Modern Bungalow Near Pittsburgh,168.16,40.492539,-80.018874,3,3
+TR-00001558,Boutique Loft Near Bloomington,778.65,40.614262,-88.953148,6,1
+TR-00001559,Cimahi Seaside Studio,245.16,-6.905360,107.517840,4,1
+TR-00001560,Hilton Novi Sad at Old Town,60.27,45.296998,19.944440,2,2
+TR-00001561,Verdun Spacious Apartment,49.00,45.462353,-73.579599,2,3
+TR-00001562,Jagraon Boutique Loft,300.66,30.777755,75.471346,6,4
+TR-00001563,Residence Inn Baoding at Market Square,76.69,38.662292,115.485024,2,3
+TR-00001564,Gò Vấp Resort with Resort Amenities,135.91,10.818284,106.682230,4,1
+TR-00001565,Charming Al Hillah Penthouse - Balcony Views,115.72,32.518962,44.480488,5,2
+TR-00001566,Seaside Studio Near Zhalantun,50.44,47.942873,122.826966,3,1
+TR-00001567,Cozy Dongfeng Villa with Kitchenette,174.91,42.738680,125.592984,3,1
+TR-00001568,Quiet Khimki Resort - Free Parking,105.95,55.912783,37.440153,5,1
+TR-00001569,Historic Resort Near Loa Janan,339.06,-0.610240,117.098443,1,1
+TR-00001570,Luxury Yelahanka Cottage with Balcony Views,476.63,13.066010,77.638303,4,5
+TR-00001571,Sabt Alalayah Villa with Walk to Restaurants,54.72,19.753990,41.718070,2,1
+TR-00001572,Bright Konotop Apartment - Hot Tub,68.06,51.474302,33.018996,5,4
+TR-00001573,Residence Inn Bukit Bintang at Bell Rock,112.82,3.138156,101.715993,2,1
+TR-00001574,Camayenne Resort with Resort Amenities,239.51,9.534230,-13.682490,3,4
+TR-00001575,Downtown Jamālpur Apartment - Great Views,115.06,25.328388,86.463434,1,1
+TR-00001576,Downtown Orël Resort - Quiet Neighborhood,559.34,52.735557,35.997133,1,1
+TR-00001577,Sheraton Louga at Main Street,113.06,15.683425,-16.377938,1,1
+TR-00001578,Contemporary Mogoditshane Condo with Kitchenette,642.51,-24.614902,25.848591,4,5
+TR-00001579,Boutique Guesthouse Near Kamuli,183.80,0.800955,33.246908,3,4
+TR-00001580,Shumen Penthouse with Kitchenette,91.22,43.088915,26.866798,2,3
+TR-00001581,Bright Pomona Condo - Garden Patio,146.25,34.061561,-117.731184,2,3
+TR-00001582,Sheraton Dawukou at Main Street,812.38,39.053024,106.412606,1,1
+TR-00001583,Elegant Beirut Condo - Resort Amenities,320.45,33.896183,35.503803,1,2
+TR-00001584,Tezpur Bright Guesthouse,50.69,26.663383,92.867311,3,2
+TR-00001585,Hyatt Elbistan at Central Park,52.20,38.375388,37.126498,1,1
+TR-00001586,Seaside Mohammedia Townhouse - Garden Patio,246.28,33.704000,-7.364735,1,2
+TR-00001587,Luxury Indianapolis Apartment - Hot Tub,321.73,39.705623,-86.244227,5,1
+TR-00001588,Downtown Usera Loft with Balcony Views,932.76,40.391864,-3.705276,1,2
+TR-00001589,Hilton Mandaue City at Old Town,82.03,10.324257,123.922142,2,1
+TR-00001590,Modern Suncheon Loft - Garden Patio,143.45,34.935025,127.468327,2,2
+TR-00001591,Canberra Townhouse with Hot Tub,284.20,-35.289517,149.138007,2,1
+TR-00001592,Modern Kozhikode Suite - Private Pool,269.89,11.256125,75.766254,4,2
+TR-00001593,Downtown Cottage Near Lianyungang,226.71,34.478126,119.185478,3,2
+TR-00001594,Charming Lapu-Lapu City Townhouse with Kitchenette,53.73,10.301504,123.953025,2,2
+TR-00001595,Hilton Abidjan at Bell Rock,848.50,5.337275,-4.007783,2,1
+TR-00001596,Cozy Jizan Cabin - Kitchenette,186.50,16.822672,42.520666,4,5
+TR-00001597,Marriott Bydgoszcz at Market Square,747.90,53.134616,17.973245,3,3
+TR-00001598,Contemporary Guesthouse Near Kambove,189.94,-10.815215,26.551361,2,3
+TR-00001599,Quiet Townhouse Near Kafanchan,46.27,9.605703,8.307000,2,1
+TR-00001600,Banhā Apartment with Workspace Ready,60.46,30.443629,31.222822,5,1
+TR-00001601,Boutique Vadodara Cabin with Great Views,680.84,22.405452,73.196614,1,2
+TR-00001602,Hilton Çorum at Central Park,482.12,40.428444,34.938402,4,1
+TR-00001603,Farīdpur Studio with Rooftop Terrace,66.70,28.168883,79.527552,5,5
+TR-00001604,Holiday Inn Tetovo at Main Street,995.49,41.974728,20.885724,2,3
+TR-00001605,Holiday Inn Manjhand at Harbor View,118.87,25.956109,68.185805,4,2
+TR-00001606,Quiet Jessore Townhouse - Near Transit,70.68,23.319770,89.342512,2,2
+TR-00001607,Yangjiang Sunny Resort,107.50,21.852354,111.925278,1,2
+TR-00001608,Cozy Cottage Near Ibaraki,214.66,34.819847,135.584265,4,4
+TR-00001609,Contemporary Caserta Villa with Balcony Views,182.62,41.035352,14.355488,1,1
+TR-00001610,Modern Zaraza Apartment - Free Parking,164.69,9.308916,-65.194026,1,1
+TR-00001611,Spacious Shimodate Cottage - Workspace Ready,74.82,36.301905,139.992190,4,2
+TR-00001612,Sunny Cottage Near Brasília,272.32,-15.782583,-47.941597,2,2
+TR-00001613,Bright Townhouse Near Cangaiba,165.00,-23.493032,-46.511782,2,1
+TR-00001614,Boutique Yuma Cabin - Near Transit,1173.22,32.672454,-114.731882,2,3
+TR-00001615,Boutique Bungalow Near Arica,306.23,-18.665618,-70.473543,2,1
+TR-00001616,Stylish Fuyang Suite with Near Transit,77.23,32.896659,115.936617,2,3
+TR-00001617,Spacious Dalūpura Cabin with Workspace Ready,230.30,28.607533,77.324865,2,1
+TR-00001618,Marriott Balasore at University District,881.05,21.361434,86.852692,1,1
+TR-00001619,Boutique Bitung Guesthouse - Hot Tub,406.86,1.542447,125.150540,4,1
+TR-00001620,Cozy Commonwealth Condo with Great Views,47.52,14.704434,121.069955,3,2
+TR-00001621,Bafia Condo with Walk to Restaurants,86.99,4.767873,11.425912,2,3
+TR-00001622,Modern Guesthouse Near Tabuk,347.83,28.542050,36.234809,4,1
+TR-00001623,Hilton Kukichūō at University District,233.08,36.042379,139.647856,4,4
+TR-00001624,Betūl Cozy Guesthouse,65.87,22.001750,77.929359,1,2
+TR-00001625,Soyapango Elegant Resort,129.16,13.710822,-89.146771,3,3
+TR-00001626,Downtown Edogawe Townhouse - Family Friendly,89.31,35.700475,139.861032,3,2
+TR-00001627,Spacious Zhenping Cabin - Quiet Neighborhood,771.58,32.955800,112.168696,1,2
+TR-00001628,Miaoli Luxury Cottage,84.79,24.547949,120.861386,3,4
+TR-00001629,Jinxiang Cottage with Private Pool,797.54,27.388166,120.689466,3,1
+TR-00001630,Katunayaka Townhouse with Resort Amenities,661.88,7.168650,79.863914,3,4
+TR-00001631,Antsirabe Sunny Cabin,57.56,-19.827095,47.070191,2,3
+TR-00001632,Hyatt Catacamas at Bell Rock,237.79,14.562390,-85.968377,2,3
+TR-00001633,Stylish Apartment Near Babamba,234.90,0.619278,27.522036,1,2
+TR-00001634,Stylish Houzhen Suite with Private Pool,277.89,36.971860,118.967574,1,1
+TR-00001635,Stylish Cottage Near Knoxville,148.67,35.775220,-83.733294,2,2
+TR-00001636,Sunny Penthouse Near Chita,58.86,34.994156,136.854558,1,2
+TR-00001637,Charming Zhlobin Resort with Workspace Ready,153.65,52.989959,29.954739,1,1
+TR-00001638,Residence Inn Morioka at Riverfront,184.19,39.642238,141.080991,4,5
+TR-00001639,Shahkot Spacious Townhouse,105.72,31.538600,73.419117,3,3
+TR-00001640,Hilton Olomouc at Riverfront,169.50,49.447797,17.400291,4,5
+TR-00001641,Stylish Townhouse Near Mulugu,96.61,18.213194,80.076095,2,1
+TR-00001642,Ban Khlong Prawet Seaside Townhouse,179.58,13.714825,100.670532,5,2
+TR-00001643,Stylish Townhouse Near Wangqing,83.95,43.250907,129.714818,4,5
+TR-00001644,Bright Loft Near Yalova,118.74,40.723517,29.285628,2,2
+TR-00001645,Quiet Apartment Near Petropavlovsk-Kamchatsky,69.39,53.094035,159.094049,2,2
+TR-00001646,Ðông Hà Quiet Apartment,184.37,16.875074,107.171114,2,3
+TR-00001647,Sivakasi Charming Studio,458.24,9.508268,77.731578,3,3
+TR-00001648,Baishan Villa with Kitchenette,1129.70,41.921515,126.449741,5,3
+TR-00001649,Quiet Murcia Townhouse - City Center,223.74,37.959015,-1.167441,5,1
+TR-00001650,Cozy Studio Near Hanau am Main,60.97,50.105796,8.909030,2,2
+TR-00001651,Spacious Penthouse Near Bukoba,205.29,-1.332634,31.876806,1,2
+TR-00001652,Modern Cabin Near Kumertau,66.09,52.848193,55.876049,2,2
+TR-00001653,Nazran Studio with Great Views,350.11,43.290715,44.828268,2,2
+TR-00001654,Badajoz Villa with Hot Tub,118.23,39.121123,-6.902217,4,2
+TR-00001655,Dalian Apartment with Rooftop Terrace,112.82,38.903993,121.692061,6,4
+TR-00001656,San José de Guanipa Historic Townhouse,1175.26,8.894264,-64.194114,4,1
+TR-00001657,Stylish Loft Near Halton Hills,155.69,43.637174,-79.927006,2,3
+TR-00001658,Downtown Toyota Studio with Balcony Views,117.74,35.066004,137.135059,5,5
+TR-00001659,Sunny Cape Town Condo - Great Views,366.00,-33.930453,18.422481,1,2
+TR-00001660,Cozy Guesthouse Near Kyōtanabe,125.35,34.809122,135.758428,4,3
+TR-00001661,Boutique Nābha Suite - Private Pool,379.68,30.418018,76.226608,1,1
+TR-00001662,Sheraton Melong at Harbor View,161.38,5.152149,9.972567,3,4
+TR-00001663,Bright Cottage Near Mek’ī,323.80,8.197130,38.806453,4,5
+TR-00001664,Boutique Ngã Bảy Cabin with Kitchenette,236.90,9.754358,105.769624,2,3
+TR-00001665,Quiet Tepic Condo - Balcony Views,150.93,21.551799,-104.942767,3,2
+TR-00001666,Cozy Haridwar Townhouse - Kitchenette,153.24,29.974534,78.094351,4,4
+TR-00001667,Bright Penthouse Near Kāsganj,137.21,27.855140,78.599398,2,1
+TR-00001668,Sunny Tumen Guesthouse with Garden Patio,75.30,42.962638,129.844111,2,3
+TR-00001669,Seaside Penthouse Near Anshan,144.78,41.104091,123.017580,2,2
+TR-00001670,Spacious Diez de Octubre Resort - Hot Tub,241.13,23.094657,-82.352238,2,1
+TR-00001671,Holiday Inn Tamano at Harbor View,561.92,34.513750,133.890688,1,2
+TR-00001672,Stylish Zrenjanin Villa with Garden Patio,246.91,45.264179,20.391205,4,3
+TR-00001673,Fukui-shi Townhouse with Resort Amenities,96.17,36.049282,136.195170,2,1
+TR-00001674,Holiday Inn Barbil at Central Park,219.04,22.100248,85.343829,2,3
+TR-00001675,Sóc Trăng Bright Suite,317.15,9.656787,105.996275,3,3
+TR-00001676,Contemporary Ina Cabin - Family Friendly,361.49,35.721788,137.956625,3,2
+TR-00001677,Holiday Inn Jamūī at Central Park,185.20,24.937324,86.305156,3,3
+TR-00001678,Stylish Huyện Lâm Hà Resort with Rooftop Terrace,46.73,11.854768,108.221626,6,1
+TR-00001679,Sunny Studio Near Cedar Rapids,112.45,41.975702,-91.659337,1,1
+TR-00001680,Stylish Guesthouse Near Petare,231.12,10.471698,-66.798617,3,1
+TR-00001681,Modern Suite Near Gambēla,161.49,8.331384,34.475209,2,2
+TR-00001682,Quiet Townhouse Near Lembang,99.69,-6.784081,107.587423,4,1
+TR-00001683,Residence Inn Usta Muhammad at Market Square,175.46,28.141032,68.077580,4,4
+TR-00001684,Residence Inn Dhuliān at Harbor View,81.55,24.633272,87.890960,4,4
+TR-00001685,Seaside Pengpu Townhouse - Walk to Restaurants,52.02,31.276928,121.432841,2,1
+TR-00001686,Historic Townhouse Near Amadora,107.05,38.747122,-9.222648,4,3
+TR-00001687,Marriott Ibagué at Arts Quarter,212.65,4.383851,-75.024564,2,1
+TR-00001688,Downtown Suite Near Tepexpan,185.61,19.614796,-98.954214,3,3
+TR-00001689,Elegant Mīāndoāb Cabin - Balcony Views,189.25,36.956039,46.090324,4,2
+TR-00001690,Boutique Cabo Frio Cabin with Quiet Neighborhood,190.23,-22.859628,-42.058924,1,2
+TR-00001691,León Modern Guesthouse,216.89,12.363450,-86.951495,4,1
+TR-00001692,Al Līth Studio with Garden Patio,61.96,19.978860,40.337067,5,2
+TR-00001693,Downtown Penthouse Near Brigittenau,109.03,48.240270,16.384811,3,3
+TR-00001694,Modern Fort Smith Apartment with Garden Patio,191.94,35.256948,-94.413113,4,5
+TR-00001695,Sheraton Sétif at Central Park,116.65,36.239347,5.416114,1,1
+TR-00001696,Marriott Yiwu at Arts Quarter,130.54,29.306311,120.099999,1,2
+TR-00001697,Oyo Sunny Condo,207.90,7.901475,3.973470,1,2
+TR-00001698,Boutique Apartment Near Zango,137.70,-9.021208,13.359940,1,1
+TR-00001699,Boutique Troisdorf Townhouse with Workspace Ready,136.43,50.793875,7.161253,1,2
+TR-00001700,Jaraguá do Sul Boutique Condo,153.54,-26.510424,-48.973042,3,2
+TR-00001701,Coffs Harbour Charming Cabin,353.02,-30.073763,153.277863,1,2
+TR-00001702,Bilecik Sunny Cabin,188.58,40.094290,30.021098,4,4
+TR-00001703,Seaside Moanda Guesthouse - Private Pool,414.47,-1.713488,13.152020,2,3
+TR-00001704,Modern Penthouse Near Yurihonjō,230.20,39.332702,140.042318,4,5
+TR-00001705,Sunny Corona Bungalow - Kitchenette,87.80,33.856685,-117.613080,3,4
+TR-00001706,Dearborn Guesthouse with Walk to Restaurants,144.05,42.303381,-83.190874,2,3
+TR-00001707,Bondoukou Townhouse with Rooftop Terrace,164.61,8.103830,-2.976630,5,3
+TR-00001708,Marriott Mar’ino at Harbor View,73.70,55.661199,37.728147,1,2
+TR-00001709,Contemporary Al Fayyum Apartment - Walk to Restaurants,494.48,29.279005,30.826310,1,1
+TR-00001710,Residence Inn Aurora at Market Square,296.95,39.767869,-104.824080,2,3
+TR-00001711,Hilton Queimados at Arts Quarter,413.86,-22.714566,-43.599303,2,2
+TR-00001712,Pattukkottai Sunny Condo,60.31,10.449697,79.421090,4,3
+TR-00001713,Matsue Stylish Apartment,312.32,35.478456,133.100445,3,1
+TR-00001714,Boutique Tashkent Townhouse - Great Views,333.02,41.262342,69.211608,1,2
+TR-00001715,Khammam Luxury Guesthouse,246.73,17.152754,80.166410,1,1
+TR-00001716,Marriott Palmira at Market Square,146.15,3.508736,-76.302256,1,2
+TR-00001717,Quiet Bengbu Guesthouse - Kitchenette,164.30,32.989131,117.423455,2,2
+TR-00001718,Reseda Seaside Villa,477.02,34.196257,-118.525001,3,2
+TR-00001719,Sunny Cabin Near Casa Nova,205.65,-9.249983,-40.888075,6,2
+TR-00001720,Sheraton San at Bell Rock,789.33,13.727824,-4.625926,2,1
+TR-00001721,Spacious Kraków Guesthouse with Near Transit,467.67,50.161198,20.094483,3,4
+TR-00001722,Modern Villa Near Praia,92.28,15.102652,-23.343116,5,1
+TR-00001723,Savar Charming Resort,109.28,23.844545,90.290145,3,3
+TR-00001724,Luxury Resort Near Saunda,49.23,23.703277,85.264701,2,1
+TR-00001725,Radom Penthouse with Quiet Neighborhood,327.40,51.471714,21.114938,2,1
+TR-00001726,Contemporary Viladecans Studio with Kitchenette,59.69,41.323370,2.000239,3,3
+TR-00001727,Boutique Shaoshan Suite with Walk to Restaurants,116.65,27.861616,112.531895,2,1
+TR-00001728,Historic Chitose Studio with Hot Tub,169.60,42.781339,141.660035,2,3
+TR-00001729,Modern Tianjin Loft - Resort Amenities,465.13,39.089903,117.192269,3,2
+TR-00001730,Sunny Kanazawa Bungalow with Walk to Restaurants,97.69,36.567542,136.619892,4,5
+TR-00001731,Krishnagiri Townhouse with Resort Amenities,60.39,12.468568,78.170885,4,3
+TR-00001732,Dipalpur Boutique Cottage,166.89,30.662547,73.659147,2,3
+TR-00001733,Bhola Guesthouse with Family Friendly,1020.90,22.717729,90.534626,3,1
+TR-00001734,Historic Moreno Valley Townhouse - City Center,100.35,33.990816,-117.237767,2,3
+TR-00001735,Liuxin Stylish Resort,66.54,34.379243,117.118558,4,4
+TR-00001736,Kiserian Charming Bungalow,355.62,-1.436687,36.663309,3,3
+TR-00001737,Sunny Kyivskyi Villa - Workspace Ready,222.93,49.605781,34.524493,3,2
+TR-00001738,Marriott Bihać at Arts Quarter,237.85,44.955367,16.204333,3,4
+TR-00001739,Sunny Khuzdar Studio - Great Views,46.14,27.929592,66.229946,1,2
+TR-00001740,Spacious Ponta Porã Cottage with Family Friendly,123.20,-22.541581,-55.723047,1,1
+TR-00001741,Moriya Studio with Walk to Restaurants,45.11,35.930016,140.008035,3,4
+TR-00001742,Graaff Reinet Bungalow with Near Transit,1099.33,-32.451517,24.718320,2,1
+TR-00001743,Elegant Cabin Near Panjin,83.42,41.100778,122.069846,4,1
+TR-00001744,Hilton Quận Mười Một at Times Square,134.08,10.757346,106.642801,3,4
+TR-00001745,Sefrou Townhouse with City Center,144.03,33.815856,-4.722644,1,1
+TR-00001746,Modern Loft Near Kurgan,104.39,55.152407,65.007004,3,3
+TR-00001747,Downtown Khanna Penthouse with Garden Patio,480.08,30.705620,76.244164,2,2
+TR-00001748,Elegant Anbu Studio with Private Pool,73.84,23.466925,116.664945,3,2
+TR-00001749,La Haute-Saint-Charles Boutique Guesthouse,781.43,46.886946,-71.360185,4,4
+TR-00001750,Tiruppur Charming Resort,121.83,11.118539,77.355549,1,1
+TR-00001751,Polokwane Downtown Loft,240.90,-24.003342,29.349306,4,4
+TR-00001752,Holiday Inn Edéa at Arts Quarter,175.53,3.658140,10.291841,5,1
+TR-00001753,Cozy Maroúsi Cabin - Balcony Views,145.62,38.053033,23.793935,2,1
+TR-00001754,Castelldefels Boutique Loft,158.48,41.274411,1.952195,2,3
+TR-00001755,Virudhachalam Luxury Bungalow,88.27,11.509946,79.385291,2,3
+TR-00001756,Elegant Tychy Studio with Resort Amenities,88.17,50.120735,18.973908,4,3
+TR-00001757,Sur Spacious Loft,94.10,22.949390,59.628627,1,1
+TR-00001758,Bright Tecate Resort - Hot Tub,95.69,32.454192,-116.542165,2,2
+TR-00001759,Marriott Ashgabat at Market Square,91.65,38.121571,58.248558,3,2
+TR-00001760,Neyyāttinkara Sunny Cabin,217.11,8.416306,77.078705,2,3
+TR-00001761,Spacious Ankang Studio with Near Transit,72.84,32.615098,109.070022,1,1
+TR-00001762,Cozy Las Tunas Bungalow with Kitchenette,103.97,20.963076,-77.116535,1,1
+TR-00001763,Residence Inn Agadez at University District,97.05,16.990894,8.008398,2,3
+TR-00001764,Bela Studio with Resort Amenities,103.24,25.879539,81.958022,2,3
+TR-00001765,Bang Bon Sunny Resort,52.48,13.652065,100.386355,1,2
+TR-00001766,Nantou Condo with Quiet Neighborhood,209.18,22.695344,113.256908,3,4
+TR-00001767,Downtown Hyosha Cabin with Hot Tub,283.03,0.711382,29.438486,2,2
+TR-00001768,Ismailia Cozy Cabin,87.40,30.483100,32.412251,1,2
+TR-00001769,Kennewick Charming Suite,178.06,46.224074,-119.126208,4,1
+TR-00001770,Historic Worcester Studio with Family Friendly,56.58,-33.518242,19.460823,5,1
+TR-00001771,Boutique Harihar Cabin - Resort Amenities,108.75,14.524067,75.842155,1,1
+TR-00001772,Residence Inn A Coruña at Harbor View,136.79,43.361924,-8.451609,2,2
+TR-00001773,Elegant Studio Near Shenzhen,192.80,22.551981,114.065846,3,2
+TR-00001774,Marriott San Andrés Tuxtla at Arts Quarter,61.76,18.213623,-94.948451,2,2
+TR-00001775,Boutique Penthouse Near Fengyi,65.68,25.602508,100.345829,5,4
+TR-00001776,Nehe Cottage with Free Parking,242.51,48.266144,125.044510,2,2
+TR-00001777,Sattahip Boutique Studio,207.57,12.744647,100.813638,2,1
+TR-00001778,Hyatt Parli Vaijnāth at Harbor View,103.65,18.817490,76.534325,2,2
+TR-00001779,Seaside Guesthouse Near Elgin,155.66,42.074502,-88.332508,3,4
+TR-00001780,Spacious Condo Near Margate,108.74,51.387334,1.380252,1,2
+TR-00001781,Ban Ko Sire Stylish Loft,334.62,7.876608,98.419892,2,3
+TR-00001782,Tiflet Guesthouse with Family Friendly,96.12,33.966375,-6.251584,4,1
+TR-00001783,Luxury Oas Townhouse - Near Transit,77.47,13.269849,123.500475,3,1
+TR-00001784,Downtown Villa Near Bhakkar,302.89,31.575968,71.079291,4,2
+TR-00001785,Hilton Shangrao at Market Square,341.54,28.266370,118.216159,2,1
+TR-00001786,Hilton Yangzhou at University District,233.79,32.398607,119.403597,4,2
+TR-00001787,Cozy Payakumbuh Resort with Quiet Neighborhood,201.11,-0.153474,100.625971,3,4
+TR-00001788,Sunny Trieste Resort with Rooftop Terrace,107.19,45.461808,13.794003,3,2
+TR-00001789,Stylish Dharmavaram Guesthouse - Hot Tub,107.96,14.528704,77.783980,2,3
+TR-00001790,Modern Bāqershahr Suite - Quiet Neighborhood,111.98,35.563512,51.455301,3,3
+TR-00001791,Moa Bright Penthouse,368.30,20.749011,-74.750993,4,5
+TR-00001792,Holiday Inn Uwajima at Arts Quarter,431.72,33.366433,132.558075,2,1
+TR-00001793,Kabankalan Luxury Cottage,106.94,9.931152,122.810586,4,3
+TR-00001794,Bright Sultan Kudarat Guesthouse - Near Transit,153.86,7.232018,124.254704,4,1
+TR-00001795,Hilton Liangxiang at Bell Rock,74.71,39.735244,116.085376,3,2
+TR-00001796,Cozy Zibo Loft - Walk to Restaurants,320.98,36.798913,118.060396,2,1
+TR-00001797,Seaside Studio Near Gemlik,82.24,40.429657,29.112257,2,3
+TR-00001798,Downtown Shujaabad Cabin with Kitchenette,111.75,29.861677,71.376869,1,1
+TR-00001799,Downtown Resort Near Koch Bihār,105.85,26.388109,89.383845,2,2
+TR-00001800,Stylish Guesthouse Near Çorlu,59.10,41.119936,27.829403,3,1
+TR-00001801,Modern São Sebastião Bungalow with Quiet Neighborhood,113.43,-15.907577,-47.768359,4,5
+TR-00001802,Charming Studio Near Aktobe,118.12,50.381208,57.577332,2,1
+TR-00001803,Hilton Frederick at University District,58.84,39.394624,-77.300081,1,2
+TR-00001804,Charming Leskovac Guesthouse with Hot Tub,157.99,43.119727,22.024715,1,2
+TR-00001805,Hilton West Bromwich at University District,376.01,52.516610,-1.973301,1,1
+TR-00001806,Stylish Loft Near Grajaú,193.88,-5.799814,-46.316237,1,1
+TR-00001807,Elegant Essen Cottage - Near Transit,291.29,51.486072,7.028164,4,2
+TR-00001808,Bānswāra Penthouse with Near Transit,1029.94,23.495661,74.562462,3,1
+TR-00001809,Elegant Santa Cruz Guesthouse - Great Views,68.92,14.598826,120.974210,2,3
+TR-00001810,Marriott Brighouse-City Centre at University District,74.45,49.161593,-123.130014,3,3
+TR-00001811,Yichun Charming Resort,101.90,27.736300,114.331456,2,3
+TR-00001812,Yintai Modern Apartment,178.33,35.112790,109.108501,2,2
+TR-00001813,Quiet Lala Musa Studio - Workspace Ready,126.76,32.649849,73.903955,2,2
+TR-00001814,Saphan Sung Elegant Guesthouse,375.65,13.761175,100.680979,2,2
+TR-00001815,Sunny Guesthouse Near Bayan Hot,375.11,38.738477,105.451595,2,3
+TR-00001816,Contemporary Jiashan Penthouse - Quiet Neighborhood,140.63,30.772107,120.878013,2,2
+TR-00001817,Bright Lysychansk Cabin with Rooftop Terrace,343.12,48.902018,38.439397,4,1
+TR-00001818,Elegant Zamora Penthouse - Kitchenette,59.97,41.380974,-5.758499,3,4
+TR-00001819,Puducherry Suite with Balcony Views,87.97,11.923186,79.841237,2,1
+TR-00001820,Cozy Los Rastrojos Condo with Quiet Neighborhood,255.13,10.030669,-69.239598,1,2
+TR-00001821,Downtown Studio Near Fort Myers,133.79,26.635350,-81.873458,2,3
+TR-00001822,Cozy Philadelphia Cabin - Private Pool,82.01,39.953425,-75.172663,2,1
+TR-00001823,Elegant Komendantsky aerodrom Resort with Rooftop Terrace,217.57,60.002910,30.269799,2,2
+TR-00001824,Charming Luleå Villa - Garden Patio,83.71,65.406062,22.392751,2,2
+TR-00001825,Cozy Mīzan Teferī Condo - Family Friendly,116.45,6.980939,35.500608,3,3
+TR-00001826,Kyiv Cozy Townhouse,354.70,50.457680,30.532589,2,3
+TR-00001827,Contemporary Wangkui Condo with Great Views,134.60,46.828133,126.354804,1,2
+TR-00001828,Brumado Downtown Cottage,221.34,-14.612518,-41.291437,6,5
+TR-00001829,Seaside Tolyatti Suite with Rooftop Terrace,317.66,53.485355,49.226327,3,4
+TR-00001830,Historic Yaoji Guesthouse - Rooftop Terrace,77.60,34.135938,117.780828,2,2
+TR-00001831,Seaside Arraiján Penthouse with Workspace Ready,62.34,8.957299,-79.696183,2,3
+TR-00001832,Boutique Fayetteville Loft - Walk to Restaurants,493.70,36.027926,-94.156298,4,2
+TR-00001833,Stylish Bảo Lộc Condo with Resort Amenities,342.29,11.536923,107.643166,5,2
+TR-00001834,Spacious Clermont-Ferrand Villa with Hot Tub,158.25,45.360357,3.158145,4,2
+TR-00001835,Charming Ostrowiec Świętokrzyski Cottage with Kitchenette,108.87,51.022348,21.411199,2,2
+TR-00001836,Bright Punta Alta Cabin - Garden Patio,97.07,-38.841592,-62.083074,2,2
+TR-00001837,Elegant Basmat Guesthouse - Workspace Ready,366.94,19.425713,77.148790,4,1
+TR-00001838,San Pedro de Macorís Cabin with Balcony Views,134.36,18.340727,-69.366482,4,2
+TR-00001839,Bright Thika Guesthouse - Walk to Restaurants,175.70,-1.023595,37.055598,2,3
+TR-00001840,Quiet Apartment Near Phuthaditjhaba,492.77,-28.595591,28.781381,2,2
+TR-00001841,Luxury Cabin Near Kunyang,73.26,27.681599,120.611495,2,1
+TR-00001842,Stylish Acton Studio with Free Parking,414.78,51.497848,-0.257752,2,3
+TR-00001843,San Timoteo Modern Bungalow,169.64,9.886011,-71.261748,4,3
+TR-00001844,Shiojiri Suite with Resort Amenities,695.59,36.070552,137.936311,4,3
+TR-00001845,Residence Inn Kuznetsk at Central Park,281.17,52.754876,46.601869,5,1
+TR-00001846,Charming Bungalow Near Putney,170.51,51.453430,-0.218258,1,2
+TR-00001847,Sheraton Shixing at Bell Rock,200.79,25.062287,113.968808,1,1
+TR-00001848,Boutique Juja Condo - Free Parking,186.37,-1.076350,37.014273,4,3
+TR-00001849,Chauk Elegant Guesthouse,69.81,21.061964,94.907059,1,1
+TR-00001850,Hilton Ust-Kamenogorsk at Central Park,224.26,49.966651,82.893850,3,1
+TR-00001851,Stylish Kolda Suite - Balcony Views,69.03,12.418373,-14.862200,2,3
+TR-00001852,San Pedro de la Paz Bungalow with Workspace Ready,142.83,-36.855199,-73.100882,4,5
+TR-00001853,Hulan Ergi Downtown Resort,1183.81,47.167616,123.611593,4,2
+TR-00001854,Halle (Saale) Stylish Studio,236.71,51.541684,12.074468,4,5
+TR-00001855,Boutique Cottage Near Hangzhou,101.46,30.254085,120.181522,2,3
+TR-00001856,Xuhui Cottage with Private Pool,118.18,31.197789,121.457858,1,2
+TR-00001857,Bright Mansa Guesthouse with City Center,231.41,-11.071309,29.038342,2,2
+TR-00001858,Kotō Loft with Rooftop Terrace,219.91,32.778322,130.739509,2,3
+TR-00001859,Cozy Bazhong Cabin with Great Views,653.30,31.716379,106.531575,2,2
+TR-00001860,Bright Loft Near Vedado del Cotorro,203.25,23.048723,-82.280934,2,2
+TR-00001861,Charming Chiang Rai Apartment with Hot Tub,657.05,19.835230,99.806874,2,1
+TR-00001862,Stylish Villa Near Boynton Beach,111.65,26.506221,-80.047113,3,3
+TR-00001863,Muricay Villa with Kitchenette,133.45,7.827658,123.495607,1,2
+TR-00001864,Marriott Ontario at Riverfront,171.30,34.073426,-117.646266,2,2
+TR-00001865,Tampico Cottage with Balcony Views,220.42,22.285041,-97.860331,2,3
+TR-00001866,Boutique Penthouse Near Podilskyi,47.38,48.501389,32.282178,3,4
+TR-00001867,Contemporary La Rochelle Resort with Quiet Neighborhood,54.39,46.218353,-1.593926,5,4
+TR-00001868,Saldanha Elegant Suite,122.52,-32.989801,18.037086,3,3
+TR-00001869,Holiday Inn Balashikha at Times Square,95.03,55.813681,37.970046,3,1
+TR-00001870,Rio do Sul Quiet Resort,237.29,-27.038616,-49.488556,2,2
+TR-00001871,Boutique Cursino Villa - Near Transit,177.70,-23.633860,-46.618404,4,2
+TR-00001872,Contemporary Suite Near Nagoya,155.27,35.160338,136.916452,3,1
+TR-00001873,Spacious Condo Near Cherepovets,247.69,58.863611,38.140823,4,3
+TR-00001874,Charming Townsville Townhouse - Kitchenette,143.35,-19.456823,146.330806,4,1
+TR-00001875,Florida Loft with Walk to Restaurants,359.81,21.565893,-78.249015,4,4
+TR-00001876,Quiet Arrah Penthouse with Quiet Neighborhood,133.04,25.491419,84.623505,2,3
+TR-00001877,Charming Kotlovka Cottage - Quiet Neighborhood,146.98,55.667578,37.607450,4,2
+TR-00001878,Mārkāpur Luxury Suite,455.83,15.697188,79.118803,1,2
+TR-00001879,Sunny Condo Near Beichengqu,169.92,40.305696,113.025468,3,4
+TR-00001880,Historic Longling County Studio with Family Friendly,218.31,24.578097,98.681334,1,1
+TR-00001881,Santa Clara Charming Condo,319.22,22.380403,-79.900439,2,2
+TR-00001882,Faisalabad Villa with Resort Amenities,313.07,31.359975,73.063372,1,2
+TR-00001883,Modern Loft Near Chelyabinsk,1156.19,55.207615,61.441031,1,1
+TR-00001884,Kangsŏn Guesthouse with Balcony Views,100.20,38.950538,125.590086,4,5
+TR-00001885,Seaside Fall River Suite - Workspace Ready,209.98,41.698165,-71.095002,4,1
+TR-00001886,Holiday Inn Bibir Hat at Arts Quarter,299.50,22.610563,91.841219,2,3
+TR-00001887,Sheraton Launceston at University District,107.49,-41.635121,146.761563,3,1
+TR-00001888,Jahrom Penthouse with Hot Tub,83.80,28.334924,53.608964,5,4
+TR-00001889,Residence Inn Guyuan at Riverfront,98.47,35.808880,106.458486,2,3
+TR-00001890,Residence Inn South Jordan at Bell Rock,124.85,40.570598,-111.912822,2,1
+TR-00001891,Sunny Yogyakarta Guesthouse - Free Parking,445.50,-7.813157,110.362779,4,5
+TR-00001892,Modern Hương Thủy Cabin with City Center,226.61,16.418003,107.631059,2,1
+TR-00001893,Cuíto Contemporary Condo,1134.02,-12.190364,17.004200,3,1
+TR-00001894,Burao Loft with Garden Patio,158.10,9.340144,45.950142,4,5
+TR-00001895,Ifo Apartment with Balcony Views,94.19,6.789931,3.197813,1,1
+TR-00001896,Kansas City Cottage with Walk to Restaurants,138.50,39.087726,-94.570936,2,2
+TR-00001897,Navegantes Sunny Resort,103.38,-12.592052,13.392003,3,3
+TR-00001898,Modern Palangkaraya Villa - Family Friendly,125.23,-2.016097,113.728862,4,5
+TR-00001899,Downtown Bungalow Near Quận Ba,155.21,10.780064,106.679761,2,1
+TR-00001900,Hilton Budge Budge at Harbor View,58.43,22.511497,88.200522,5,5
+TR-00001901,Hilton Cikampek at Bell Rock,371.78,-6.412590,107.398099,1,2
+TR-00001902,Elegant Konin Resort with Free Parking,1176.97,52.315485,18.094506,3,4
+TR-00001903,Las Piedras Modern Condo,229.54,-34.675672,-56.150271,2,3
+TR-00001904,Kasese Elegant Penthouse,230.88,0.099110,29.959036,5,1
+TR-00001905,Historic Cabin Near Guankou,217.07,28.088376,113.572199,3,1
+TR-00001906,Boutique Apartment Near Rāmgarh,122.83,23.609111,85.550856,1,2
+TR-00001907,Hyatt Pengze at Market Square,57.34,29.779058,116.362898,1,2
+TR-00001908,Quiet Santo André Penthouse with Near Transit,101.69,-23.651746,-46.523992,3,3
+TR-00001909,Bright Kanyama Bungalow - City Center,1113.64,-7.588972,23.908538,2,2
+TR-00001910,Mothīhāri Resort with Balcony Views,200.32,26.573513,84.994149,4,4
+TR-00001911,Spacious Thohoyandou Cottage - Kitchenette,348.33,-22.875602,30.362565,4,2
+TR-00001912,Sheraton Gaziantep at Harbor View,133.69,37.035242,37.522559,6,4
+TR-00001913,Downtown Oued Lill Guesthouse with Free Parking,56.30,36.831003,10.042145,3,1
+TR-00001914,Menglang Suite with Great Views,135.09,22.538207,99.969115,1,2
+TR-00001915,Tsushima Resort with Quiet Neighborhood,1016.13,35.167360,136.742598,5,2
+TR-00001916,Elegant Xalapa de Enríquez Condo with Free Parking,79.47,19.734735,-96.729632,2,1
+TR-00001917,Quiet Parma Apartment - Quiet Neighborhood,168.45,44.867814,10.326518,5,1
+TR-00001918,Petrodvorets Villa with Family Friendly,645.32,59.912329,29.809353,4,5
+TR-00001919,Bataysk Spacious Resort,99.38,47.131722,39.785793,5,5
+TR-00001920,Stylish Teluk Intan Suite with Rooftop Terrace,72.82,3.873595,101.159547,2,3
+TR-00001921,Limerick Boutique Condo,233.55,52.934073,-8.780028,4,4
+TR-00001922,Koshigaya Apartment with Quiet Neighborhood,307.26,35.904736,139.805640,6,5
+TR-00001923,Contemporary Studio Near Ongjin,781.39,37.920301,125.338948,3,2
+TR-00001924,Osnabrück Condo with Rooftop Terrace,60.82,52.345828,7.987806,4,5
+TR-00001925,Brockton Loft with Balcony Views,280.13,42.071227,-70.988982,3,4
+TR-00001926,Elegant Resort Near Pemalang,163.96,-6.958609,109.474716,3,3
+TR-00001927,Taungdwingyi Resort with City Center,162.83,19.858083,95.353790,3,1
+TR-00001928,Elegant Semarang Villa with Resort Amenities,65.89,-6.993963,110.478988,3,2
+TR-00001929,Aracruz Sunny Condo,64.03,-19.764875,-40.302574,4,5
+TR-00001930,Bagalkot Quiet Loft,57.28,16.360376,75.686074,3,3
+TR-00001931,Modern Campeche Villa - Free Parking,123.49,20.304528,-90.715039,1,2
+TR-00001932,Cuautla Cottage with Near Transit,47.74,18.817954,-98.943080,2,2
+TR-00001933,Boutique Carolina Guesthouse with Resort Amenities,445.52,18.361435,-65.978252,1,1
+TR-00001934,Historic Cherkessk Resort - Quiet Neighborhood,122.47,44.186193,42.171619,2,3
+TR-00001935,Hanting Cottage with Walk to Restaurants,95.82,36.805009,119.224478,2,1
+TR-00001936,Hilton Beidao at Bell Rock,482.40,34.528538,105.869185,4,3
+TR-00001937,Seaside Cabin Near Sacramento,228.43,38.583808,-121.503962,3,3
+TR-00001938,Bright Resort Near Kadi,67.66,23.278327,72.296700,2,3
+TR-00001939,Luxury Studio Near Obihiro,120.15,43.120204,143.026182,3,1
+TR-00001940,Debre Birhan Seaside Penthouse,49.28,10.020165,39.660916,3,2
+TR-00001941,Modern Pacatuba Studio with Rooftop Terrace,126.90,-3.972056,-38.650660,2,3
+TR-00001942,Vizianagaram Resort with Resort Amenities,321.11,18.169500,83.274941,3,3
+TR-00001943,Georgetown Spacious Cabin,281.89,6.422655,-58.351986,2,1
+TR-00001944,Boutique Ébolowa Villa with Garden Patio,323.36,2.891640,11.003612,1,1
+TR-00001945,Benguela Contemporary Condo,435.30,-12.578088,13.408069,2,1
+TR-00001946,Taihe Historic Condo,240.80,30.117102,106.066387,4,3
+TR-00001947,Contemporary Malanje Apartment - Free Parking,158.05,-9.404242,16.439235,4,1
+TR-00001948,Seaside Guesthouse Near Barauni,80.50,25.469465,85.975137,5,5
+TR-00001949,Charming Buenavista Villa with Free Parking,879.11,8.983335,125.374579,2,3
+TR-00001950,Charming Wolfsburg Villa - Walk to Restaurants,92.46,52.471910,10.803202,2,3
+TR-00001951,Modern Stuttgart Townhouse with City Center,69.37,48.805952,9.208871,3,4
+TR-00001952,Les Corts Cabin with Balcony Views,314.57,41.377979,2.123568,2,3
+TR-00001953,Chiang Mai Seaside Penthouse,243.53,18.955448,98.947201,4,5
+TR-00001954,Shevchenko Apartment with Family Friendly,302.41,49.565304,34.541187,5,5
+TR-00001955,Downtown Lae Resort with City Center,152.56,-6.656559,146.517535,2,1
+TR-00001956,Jeddah Downtown Studio,514.70,21.607828,38.931597,5,4
+TR-00001957,Downtown Chengalpattu Cottage - Hot Tub,323.24,12.645648,79.939740,5,2
+TR-00001958,Elegant Guesthouse Near Thuqbah,171.52,26.258331,50.206518,1,1
+TR-00001959,Contemporary Bārmer Loft - Free Parking,104.14,25.627563,71.547791,3,1
+TR-00001960,Downtown Mādabā Studio with Garden Patio,107.58,31.791846,35.809189,3,4
+TR-00001961,Hilton Fort Worth at Central Park,206.40,32.718050,-97.301881,2,1
+TR-00001962,Tijuana Quiet Loft,355.51,32.529535,-117.009204,5,3
+TR-00001963,Marriott Tongchuan at Central Park,488.73,34.880612,109.015273,1,2
+TR-00001964,Hilton Yakeshi at Market Square,102.33,49.495316,120.978366,1,2
+TR-00001965,Elegant Twifu Praso Suite with Great Views,113.80,5.568777,-1.790814,1,2
+TR-00001966,Sunny Closepet Penthouse - Private Pool,386.55,12.760654,77.318889,5,5
+TR-00001967,Boutique Bungalow Near Volzhsky,219.36,48.797477,44.765365,3,3
+TR-00001968,Stylish Nazilli Penthouse with Balcony Views,350.70,37.838425,28.340868,1,1
+TR-00001969,Teshi Old Town Townhouse with Workspace Ready,310.54,5.580729,-0.119827,5,5
+TR-00001970,Downtown Hepingjie Condo - Private Pool,308.00,42.038195,126.825129,3,4
+TR-00001971,Seaside Bungalow Near Xinji,94.58,37.807469,115.146457,2,2
+TR-00001972,Stylish Luorong Condo with Workspace Ready,54.26,24.458945,109.550765,4,4
+TR-00001973,Bright Cottage Near Slovyansk,221.87,48.874345,37.557221,3,1
+TR-00001974,Gusau Condo with Workspace Ready,46.02,12.044507,6.848214,1,2
+TR-00001975,Al Ḩawāmidīyah Apartment with Private Pool,588.75,29.921636,31.241734,2,2
+TR-00001976,Boutique Xiangtan Guesthouse - Kitchenette,134.96,27.797818,112.845357,2,1
+TR-00001977,Stavanger Studio with Private Pool,446.38,59.008062,5.684072,3,1
+TR-00001978,Residence Inn Costa Mesa at Main Street,64.55,33.644533,-117.928057,2,3
+TR-00001979,South Tangerang Resort with Hot Tub,72.54,-6.308828,106.734198,1,2
+TR-00001980,Quiet Evaton Townhouse - Hot Tub,175.18,-26.566519,27.864667,4,2
+TR-00001981,Jayapura Contemporary Villa,69.76,-2.530266,140.686479,2,1
+TR-00001982,Dhaulpur Stylish Resort,87.45,26.605219,77.897456,2,3
+TR-00001983,Melati Penthouse with Rooftop Terrace,1036.66,-7.706821,110.349691,1,2
+TR-00001984,Wuwei Quiet Bungalow,1162.54,37.653009,102.750213,1,1
+TR-00001985,Hilton Ode at Harbor View,906.09,7.710098,5.756136,1,1
+TR-00001986,Bright Rosario Penthouse - Hot Tub,86.23,-32.963550,-60.653401,3,2
+TR-00001987,Cozy Richmond Townhouse - Workspace Ready,214.13,49.179012,-123.138079,3,3
+TR-00001988,Holiday Inn Santo Domingo at Central Park,390.05,18.471113,-69.886747,4,5
+TR-00001989,Holiday Inn Dalai at Bell Rock,54.60,45.684357,124.232649,2,2
+TR-00001990,Hilton Guelmim at Times Square,72.79,28.961805,-10.173327,3,3
+TR-00001991,Seaside Xiantao Apartment with Free Parking,216.86,30.414331,113.461035,1,1
+TR-00001992,Seaside Condo Near Lu’an,91.40,31.835685,116.510408,2,1
+TR-00001993,Stylish Haicheng Suite with Workspace Ready,474.27,40.929166,122.730303,2,2
+TR-00001994,Marabá Apartment with Free Parking,145.85,-5.601106,-48.688309,2,2
+TR-00001995,Historic Shaozhuang Guesthouse with Hot Tub,179.84,36.761248,118.327576,5,5
+TR-00001996,Ballarpur Studio with Great Views,106.61,19.889089,79.320528,4,3
+TR-00001997,‘Alemaya Apartment with Private Pool,139.62,9.449604,42.007141,2,1
+TR-00001998,Quiet Penthouse Near Cali,671.48,3.485554,-76.580410,2,2
+TR-00001999,Downtown Visakhapatnam Bungalow - Garden Patio,51.42,17.677017,83.203684,3,2
+TR-00002000,Charming Resort Near Noginsk,310.87,55.858140,38.479236,5,3
+TR-00002001,Boutique Malumfashi Penthouse - Great Views,182.69,11.795606,7.641307,4,5
+TR-00002002,Elegant Roman Bungalow - Private Pool,101.92,46.908011,26.948433,3,4
+TR-00002003,Bârlad Bright Penthouse,51.22,46.138649,27.811807,1,1
+TR-00002004,Livingstone Sunny Studio,61.60,-17.565839,25.716321,1,2
+TR-00002005,Marriott Luoyang at Harbor View,68.08,34.711664,112.517553,2,2
+TR-00002006,Historic Yotsukaidō Penthouse with Walk to Restaurants,484.65,35.667959,140.188425,2,2
+TR-00002007,Cozy Cabin Near Attock City,75.90,33.767512,72.333140,4,5
+TR-00002008,Sunny Robertsonpet Resort with Great Views,288.69,13.041879,78.338641,3,2
+TR-00002009,Hyatt Wimbledon at Bell Rock,451.12,51.422833,-0.205382,2,3
+TR-00002010,Otaru Resort with Near Transit,430.94,43.252776,140.984315,3,3
+TR-00002011,Elegant Riyadh Studio - Family Friendly,52.95,24.823433,46.809676,1,2
+TR-00002012,Sheraton Salé at Times Square,261.85,34.051567,-6.789437,1,2
+TR-00002013,Stylish Apartment Near Dhenkānāl,225.08,20.545988,85.639419,4,5
+TR-00002014,Modern Nkayi Bungalow - City Center,60.53,-4.188119,13.266770,1,1
+TR-00002015,Downtown Northridge Cottage with Balcony Views,129.32,34.233361,-118.530206,4,3
+TR-00002016,Middelburg Studio with Workspace Ready,75.82,-25.843820,29.422477,1,1
+TR-00002017,Boutique Atakpamé Condo with Workspace Ready,49.44,7.690654,1.068199,4,5
+TR-00002018,Marriott Aberdeen at Old Town,458.88,22.259049,114.141877,2,3
+TR-00002019,Charming Hilversum Villa with Resort Amenities,90.63,52.240447,5.227924,3,1
+TR-00002020,Boutique Jhānsi Loft with Free Parking,439.08,25.557378,78.579725,1,2
+TR-00002021,Jinzhou Townhouse with Family Friendly,435.36,41.162205,121.080339,3,1
+TR-00002022,Elegant Paterson Guesthouse - Walk to Restaurants,390.68,40.902960,-74.177906,2,1
+TR-00002023,Elegant Lafayette Condo with Quiet Neighborhood,68.26,29.964964,-92.228472,4,3
+TR-00002024,Sunny Guesthouse Near Fengcheng,100.81,40.358162,123.954479,3,3
+TR-00002025,Sarai Alamgir Townhouse with Family Friendly,245.19,32.908546,73.763670,2,3
+TR-00002026,Sunny Huajing Villa with Balcony Views,244.64,31.120273,121.422497,1,1
+TR-00002027,Elegant Cabin Near Linshui,289.22,36.423613,114.193418,1,2
+TR-00002028,Tultepec Downtown Cabin,186.33,19.688877,-99.113559,1,1
+TR-00002029,Downtown Suite Near Mansfield,637.12,53.191577,-1.148644,4,4
+TR-00002030,Residence Inn Motijheel at University District,335.15,23.727833,90.413286,3,3
+TR-00002031,Historic Sahāranpur Villa with Free Parking,139.96,30.071877,77.663311,2,3
+TR-00002032,Sheraton Lethbridge at Main Street,101.68,49.848248,-112.807190,3,3
+TR-00002033,Cozy Zaandam Townhouse - Kitchenette,398.82,52.434264,4.829451,2,2
+TR-00002034,Cozy San Cristóbal Townhouse - City Center,739.69,18.404177,-70.111416,1,2
+TR-00002035,Paris Bungalow with Walk to Restaurants,115.55,48.853674,2.351916,2,2
+TR-00002036,Westminster Quiet Bungalow,51.30,39.856551,-105.031377,3,1
+TR-00002037,Quiet Le Tampon Condo with Great Views,84.72,-21.255406,55.508243,2,2
+TR-00002038,Holiday Inn Budapest XI. kerület at University District,567.80,47.470014,19.030374,4,2
+TR-00002039,Seaside Resort Near Kashipur,70.86,29.302810,79.092578,4,1
+TR-00002040,Sirsi Suite with Quiet Neighborhood,219.98,14.482376,74.868319,4,3
+TR-00002041,Hilton Astanajapura at Market Square,61.29,-6.807305,108.629333,1,2
+TR-00002042,Modern Shimada Villa - Free Parking,463.16,34.845779,138.177327,2,3
+TR-00002043,Bojnūrd Modern Resort,304.31,37.576505,57.129445,2,3
+TR-00002044,Quiet Jyväskylä Suite - Quiet Neighborhood,130.89,62.600195,25.638826,2,3
+TR-00002045,Sunny Malir Cantonment Cottage with Private Pool,101.83,25.017343,67.149453,1,2
+TR-00002046,Boutique La Louvière Guesthouse - Resort Amenities,83.00,50.452403,4.219393,3,1
+TR-00002047,Hilton Shikang at Times Square,382.92,21.778975,109.270862,5,2
+TR-00002048,Sunny Dunedin Cabin - Near Transit,1056.57,-45.797245,170.610012,1,1
+TR-00002049,Sunny Studio Near Kutaisi,83.40,42.491134,43.004937,2,1
+TR-00002050,Arnsberg Condo with Garden Patio,152.96,51.349055,7.997841,4,2
+TR-00002051,Contemporary Ninh Hòa Villa with Near Transit,255.86,12.426474,109.160603,2,1
+TR-00002052,Contemporary Loft Near Kadoma,310.76,34.738476,135.582211,2,1
+TR-00002053,Asahikawa Contemporary Cabin,69.02,43.866562,142.091146,2,3
+TR-00002054,Cozy Pristina Guesthouse with Rooftop Terrace,152.15,42.670561,21.260496,4,2
+TR-00002055,Holiday Inn Tanza at Times Square,598.69,14.678404,120.946783,2,3
+TR-00002056,Marriott Buchanan at Harbor View,116.19,5.829049,-10.126588,2,2
+TR-00002057,Ramla Modern Cottage,521.66,31.935321,34.864802,2,1
+TR-00002058,Historic Provo Villa - Family Friendly,1111.26,40.228131,-111.641069,6,3
+TR-00002059,Downtown Tha Raeng Villa - Near Transit,159.71,13.863412,100.656381,6,1
+TR-00002060,Diourbel Charming Cottage,365.05,14.655600,-16.251943,1,1
+TR-00002061,Chaohu Seaside Studio,290.67,31.825887,117.999070,3,2
+TR-00002062,Sheraton Trang at Old Town,396.33,7.309489,99.473291,3,3
+TR-00002063,Holiday Inn Suan Luang at Riverfront,124.97,13.721577,100.653144,1,2
+TR-00002064,Stylish Cabin Near Luis Eduardo Magalhães,137.90,-11.777371,-46.105536,3,4
+TR-00002065,Bida Modern Suite,125.33,8.888279,5.745626,3,3
+TR-00002066,Bright Humen Suite - Free Parking,107.58,22.826026,113.690121,5,2
+TR-00002067,Charming Ichikawa Cabin with Balcony Views,69.46,35.720634,139.902155,1,2
+TR-00002068,Frisco Apartment with Balcony Views,171.34,33.161630,-96.804621,4,4
+TR-00002069,Boutique Jiyuan Condo - Workspace Ready,208.82,35.046306,112.761414,2,1
+TR-00002070,Spacious Qonce Cabin with Near Transit,112.69,-32.891677,27.382196,1,1
+TR-00002071,Xinzhi Apartment with Private Pool,73.91,36.678005,111.889300,3,4
+TR-00002072,Spacious Penthouse Near Cabanatuan City,146.83,15.463919,120.977286,2,3
+TR-00002073,Rafaela Elegant Resort,139.60,-31.022122,-61.716094,4,5
+TR-00002074,Taixing Quiet Villa,876.61,32.192750,119.951919,2,2
+TR-00002075,Luxury Condo Near Ferrara,937.14,44.957002,11.595769,1,2
+TR-00002076,Quiet Suite Near Tainan,728.40,22.969095,120.226680,5,5
+TR-00002077,Cozy Baldwin Park Condo with City Center,184.62,34.075894,-117.956186,3,3
+TR-00002078,Luxury Apartment Near Xuyong,84.38,28.219390,105.465084,2,2
+TR-00002079,Boutique Amakusa Townhouse with Quiet Neighborhood,82.60,32.395195,130.277751,2,1
+TR-00002080,Yola Cabin with Walk to Restaurants,163.86,9.195943,12.471734,2,1
+TR-00002081,Sheraton Kielce at Central Park,347.89,50.941999,20.578017,3,4
+TR-00002082,Chía Sunny Studio,478.03,4.827442,-74.024890,2,3
+TR-00002083,Cozy Jardim Botânico Apartment - Walk to Restaurants,114.64,-15.862639,-47.820012,4,3
+TR-00002084,Holiday Inn Thembisa at Market Square,64.95,-26.001934,28.223072,2,1
+TR-00002085,Dourados Elegant Cabin,197.06,-22.486648,-54.519442,4,5
+TR-00002086,Seaside Slatina Guesthouse - Free Parking,454.58,44.577124,24.453805,2,2
+TR-00002087,Timişoara Cozy Guesthouse,108.79,45.848621,21.046536,1,1
+TR-00002088,Lambayong Modern Condo,396.94,6.546102,125.122535,4,1
+TR-00002089,Contemporary Sollentuna Guesthouse with Balcony Views,182.79,59.439846,17.970722,3,4
+TR-00002090,Qeładizê Cozy Villa,68.18,36.252685,45.077214,3,4
+TR-00002091,Historic Villa Near An Nu‘mānīyah,816.59,32.668597,45.291132,3,4
+TR-00002092,Yangpu Luxury Guesthouse,384.81,31.266633,121.525278,3,1
+TR-00002093,Gwangyang Townhouse with Near Transit,111.92,34.948964,127.683174,4,5
+TR-00002094,Modern Taonan Suite with Hot Tub,143.76,45.284494,122.900776,6,3
+TR-00002095,Ad Dawādimī Spacious Loft,326.31,24.817566,44.458636,3,2
+TR-00002096,Dammam Cabin with Resort Amenities,205.56,26.442758,50.096966,1,2
+TR-00002097,Cozy La Paz Bungalow - Garden Patio,201.70,-16.539207,-68.067158,3,3
+TR-00002098,Residence Inn Fernandópolis at Arts Quarter,1139.10,-20.178484,-50.264097,4,4
+TR-00002099,Cozy Nishio Resort - Resort Amenities,140.29,34.872934,137.032523,3,1
+TR-00002100,Itaberaba Bungalow with Hot Tub,90.82,-12.199499,-40.161155,5,3
+TR-00002101,Rio Rancho Elegant Suite,87.60,35.243950,-106.613458,1,1
+TR-00002102,Hilton Monkayo at Bell Rock,77.61,7.868511,125.941221,4,2
+TR-00002103,Sheraton Esna at Old Town,63.18,25.342171,32.669746,3,3
+TR-00002104,Banda Aceh Boutique Studio,366.96,5.987464,95.806226,4,3
+TR-00002105,Havířov Townhouse with Rooftop Terrace,96.19,49.762634,18.422701,2,2
+TR-00002106,Lakewood Cottage with Garden Patio,142.63,39.718378,-105.093591,1,1
+TR-00002107,Van Charming Studio,393.55,38.683095,43.471543,1,2
+TR-00002108,Quiet Harbin Studio with Free Parking,99.52,45.731278,126.588523,3,2
+TR-00002109,Kangar Historic Villa,60.08,6.542734,100.209027,2,2
+TR-00002110,Seaside Resort Near Bayside,309.11,40.740595,-73.773018,4,2
+TR-00002111,Randers Sunny Cabin,106.97,56.345562,10.156478,1,1
+TR-00002112,Spacious Resort Near Ambato,666.38,-1.147309,-78.636961,1,1
+TR-00002113,Cozy Pasuruan Apartment - Kitchenette,124.91,-7.635285,112.918814,1,2
+TR-00002114,Ozubulu Apartment with Quiet Neighborhood,298.60,5.967469,6.842602,3,1
+TR-00002115,Dabwāli Historic Bungalow,179.27,29.912649,74.683098,1,2
+TR-00002116,Fukuroi Quiet Condo,56.20,34.773797,137.917513,3,2
+TR-00002117,Hamm Penthouse with Walk to Restaurants,86.37,51.719437,7.812679,2,2
+TR-00002118,Al Ḩurshah Modern Studio,66.48,32.747594,12.682447,2,2
+TR-00002119,Carol City Seaside Apartment,159.60,25.939853,-80.252461,5,2
+TR-00002120,Cozy Kattaqo’rg’on Shahri Studio - Resort Amenities,66.99,39.851566,66.164263,1,2
+TR-00002121,Shiguai Cottage with Kitchenette,55.46,40.790438,110.366921,2,3
+TR-00002122,Tājūrā’ Resort with Rooftop Terrace,203.71,32.923774,13.390336,4,4
+TR-00002123,Boutique Providence Loft - Great Views,283.55,41.824594,-71.415531,2,1
+TR-00002124,Downtown Borsad Resort - Walk to Restaurants,190.65,22.460718,72.909345,3,3
+TR-00002125,Spacious Guesthouse Near Pekalongan,424.80,-6.861031,109.705607,5,3
+TR-00002126,Downtown Bungalow Near Zhuzhou,174.89,27.844756,113.109406,6,2
+TR-00002127,Quiet Mytishchi Resort with Hot Tub,208.59,55.917061,37.719152,3,2
+TR-00002128,Elegant Cabin Near Shankou,55.82,21.583355,109.673083,1,1
+TR-00002129,Seaside St. Catharines Bungalow - Balcony Views,90.28,43.125738,-79.302958,3,3
+TR-00002130,Sheraton Waterloo at University District,53.06,42.288308,-92.209981,2,1
+TR-00002131,Downtown Usera Studio with Great Views,436.01,40.384678,-3.690989,3,2
+TR-00002132,Stylish Guildford Suite with Free Parking,136.27,49.186514,-122.798730,6,2
+TR-00002133,Charming Townhouse Near Lutsk,97.09,50.752275,25.107734,5,4
+TR-00002134,Quiet Al Fāw Penthouse - Garden Patio,72.27,30.016825,48.419373,4,5
+TR-00002135,Charming Berestovskyi Condo - Family Friendly,98.52,48.044369,37.863113,4,3
+TR-00002136,Vīrarāghavapuram Seaside Cottage,88.94,13.089540,80.099606,4,4
+TR-00002137,Boutique Cabin Near Dārāb,69.75,28.478282,54.760529,5,4
+TR-00002138,Contemporary Badlapur Resort - Family Friendly,491.23,19.178367,73.242427,1,1
+TR-00002139,Luxury Townhouse Near Samā’il,210.89,23.165996,58.043811,3,4
+TR-00002140,Quiet Christchurch Loft - Great Views,116.87,-43.976364,172.298526,3,1
+TR-00002141,Hilton Lucas do Rio Verde at Arts Quarter,198.81,-13.209323,-56.062240,5,3
+TR-00002142,Modern Greenburgh Apartment with Private Pool,99.82,41.075382,-73.875148,1,1
+TR-00002143,Kampung Sungai Kajang Condo with Workspace Ready,101.67,3.360403,101.204700,3,1
+TR-00002144,Boutique Kāzerūn Townhouse with Great Views,223.32,29.644276,51.611730,3,4
+TR-00002145,Guelma Cottage with Family Friendly,422.18,36.402198,7.505581,3,4
+TR-00002146,Rafsanjān Contemporary Apartment,789.10,30.398179,55.919445,4,5
+TR-00002147,Stylish Gedangan Townhouse - Balcony Views,183.86,-7.374911,112.729160,2,1
+TR-00002148,Downtown Shahr-e Kord Bungalow - Free Parking,70.17,32.181634,50.801537,3,2
+TR-00002149,Jabalpur Bright Condo,56.72,23.125410,80.280156,2,1
+TR-00002150,Stylish Paris 16 Passy Townhouse - Hot Tub,48.71,48.863832,2.274825,4,1
+TR-00002151,Marriott Pančevo at Main Street,132.55,44.869985,20.628269,3,3
+TR-00002152,Hilton Katumba at Market Square,54.53,-9.256267,33.534007,1,1
+TR-00002153,Modern Quincy Apartment with Free Parking,118.83,42.227215,-70.981583,3,1
+TR-00002154,Ikire Cabin with Great Views,228.00,7.377220,4.180866,2,3
+TR-00002155,Bannu Stylish Suite,70.01,32.787933,70.334484,2,1
+TR-00002156,Quiet Pisco Townhouse - Rooftop Terrace,539.47,-13.677798,-76.208073,2,1
+TR-00002157,Contemporary Bungalow Near Pisa,104.82,43.678938,10.435977,3,4
+TR-00002158,Wah Cantt Condo with Free Parking,165.35,33.753644,72.729441,3,4
+TR-00002159,Quiet Wŏnsan Townhouse - Garden Patio,179.62,39.303546,127.569052,5,3
+TR-00002160,Elegant Cabin Near Longshui,135.79,29.510336,105.738057,1,2
+TR-00002161,Seaside Debrecen Townhouse - Balcony Views,482.94,47.538700,21.509131,3,1
+TR-00002162,Contemporary Sorong Condo - Kitchenette,170.83,-0.977532,131.167531,2,3
+TR-00002163,Sunny Studio Near Catbalogan,208.32,11.658639,124.742611,2,1
+TR-00002164,Spacious Council Bluffs Apartment with Resort Amenities,459.33,41.267798,-95.876523,5,1
+TR-00002165,Bright Cabin Near Santander,214.06,43.566146,-3.746485,3,1
+TR-00002166,Modern Isahaya Cottage - Balcony Views,59.19,32.810431,130.021612,2,3
+TR-00002167,Mestre Stylish Cottage,66.92,45.536343,12.183609,5,1
+TR-00002168,Hilton Aş Şuwayrah at Arts Quarter,220.97,32.826943,44.930187,3,2
+TR-00002169,Vila Jacui Spacious Guesthouse,237.09,-23.511112,-46.464378,1,2
+TR-00002170,Buenos Aires Historic Bungalow,125.55,-34.611998,-58.384472,5,3
+TR-00002171,Savannah Luxury Studio,217.62,31.613381,-81.266713,4,4
+TR-00002172,Salmās Sunny Apartment,179.03,38.127039,44.699611,3,1
+TR-00002173,Elegant Glasgow Cabin with Workspace Ready,432.55,55.890586,-4.249441,3,4
+TR-00002174,Hinganghāt Downtown Resort,408.51,20.425970,78.817960,2,2
+TR-00002175,Sunny Fiditi Suite - Rooftop Terrace,374.61,7.686376,3.975281,4,1
+TR-00002176,Beppu Suite with Great Views,103.06,33.264689,131.459672,5,5
+TR-00002177,Kamakura Villa with Workspace Ready,64.60,35.295424,139.545511,2,2
+TR-00002178,Sunny Suite Near Daxi,155.95,24.897267,121.282073,2,2
+TR-00002179,Fukuyama Villa with City Center,362.58,34.446206,133.359256,2,2
+TR-00002180,Datong Penthouse with Hot Tub,205.18,39.985480,113.241547,2,3
+TR-00002181,Gangu Chengguanzhen Loft with Kitchenette,117.42,34.736142,105.324355,1,1
+TR-00002182,Itaguaí Loft with Free Parking,52.60,-22.834759,-43.784743,1,2
+TR-00002183,Chongjin Condo with Resort Amenities,195.98,41.872495,129.896734,3,1
+TR-00002184,Modern Resort Near Legnica,540.22,51.184702,16.141832,4,1
+TR-00002185,Harburg Stylish Guesthouse,586.10,53.439644,9.952259,1,1
+TR-00002186,Quiet Cabin Near Mīāneh,45.94,37.742835,47.414180,2,3
+TR-00002187,Modern Shadrinsk Cottage with Resort Amenities,117.38,56.372076,63.614459,2,2
+TR-00002188,Luxury Apartment Near Zhangjiachuan,1076.85,35.060408,106.039830,3,3
+TR-00002189,Ohafia-Ifigh Cozy Guesthouse,247.09,5.646263,7.767762,4,3
+TR-00002190,Sunny Apartment Near I‘zāz,239.77,36.560445,37.089280,2,1
+TR-00002191,Bright Mascara Townhouse with Private Pool,89.74,35.394043,0.203145,3,2
+TR-00002192,Cheektowaga Boutique Loft,110.35,42.914639,-78.768927,2,2
+TR-00002193,Elegant El Jadida Loft - Near Transit,362.79,33.219891,-8.460820,3,3
+TR-00002194,Kingston Cottage with Near Transit,241.28,44.657326,-76.192733,2,3
+TR-00002195,Contemporary Bungalow Near Kodār,67.72,16.931058,79.945511,1,1
+TR-00002196,Innsbruck Seaside Bungalow,160.67,47.325236,11.120251,1,1
+TR-00002197,Hyatt Victoria at Bell Rock,202.61,28.400989,-96.914446,3,2
+TR-00002198,Alandur Guesthouse with Hot Tub,63.32,12.979166,80.186739,3,1
+TR-00002199,Historic Alicia Cabin - Quiet Neighborhood,191.74,16.801072,121.748843,3,4
+TR-00002200,East Kilbride Guesthouse with Balcony Views,319.31,55.797792,-4.140151,4,3
+TR-00002201,Ikoma Studio with Walk to Restaurants,166.20,34.696934,135.675180,3,2
+TR-00002202,Bright Penthouse Near Nyunzu,411.43,-5.802396,28.005002,3,4
+TR-00002203,Bayjī Quiet Villa,53.28,35.011722,43.399406,5,5
+TR-00002204,Dakar Loft with Resort Amenities,174.77,14.684734,-17.446056,2,2
+TR-00002205,Stylish Phalia Studio with Balcony Views,349.97,32.413116,73.602486,2,1
+TR-00002206,Senhor do Bonfim Suite with Rooftop Terrace,369.11,-10.501741,-40.191665,1,2
+TR-00002207,Modern Meleuz Loft - Rooftop Terrace,164.37,52.896233,55.846105,1,1
+TR-00002208,Modern Pak Kret Condo with Garden Patio,123.08,13.906416,100.510430,4,4
+TR-00002209,Modern Kragujevac Studio - Workspace Ready,75.13,43.903045,21.039506,2,3
+TR-00002210,Raposo Tavares Boutique Condo,130.04,-23.597012,-46.782958,2,3
+TR-00002211,Sheraton Sanchazi at Bell Rock,964.68,42.114404,126.625487,3,1
+TR-00002212,Sunny Nam Định Guesthouse with Rooftop Terrace,85.56,20.349481,106.146078,2,2
+TR-00002213,Thành Phố Bà Rịa Sunny Cabin,168.01,10.546316,107.146276,3,4
+TR-00002214,Charming Villa Near Doncaster,249.32,53.563844,-1.155057,1,1
+TR-00002215,Sheraton Phú Thọ at Bell Rock,234.10,21.356742,105.205955,2,2
+TR-00002216,Marriott Xiayang at Riverfront,221.41,31.151481,121.121453,3,3
+TR-00002217,Minyat an Naşr Cozy Cabin,117.24,31.131844,31.661659,5,1
+TR-00002218,Modern T’aet’an-ŭp Condo - Near Transit,767.17,38.101905,125.236297,5,4
+TR-00002219,Sullana Elegant Guesthouse,68.98,-4.912124,-80.758561,4,5
+TR-00002220,Holiday Inn Nalchik at Central Park,92.17,43.442363,43.638779,2,3
+TR-00002221,Saint-Paul Cottage with Walk to Restaurants,312.69,-21.065618,55.300142,2,3
+TR-00002222,Historic Apartment Near Olmaliq,138.28,40.865609,69.565431,2,1
+TR-00002223,Marriott Zhaodun at University District,238.83,34.307058,117.874599,2,3
+TR-00002224,Modern Fujairah Studio - Family Friendly,87.21,25.100464,56.311246,3,1
+TR-00002225,Contemporary Villa Near Atambua,121.92,-9.225775,124.943318,2,2
+TR-00002226,Residence Inn Point Pedro at Arts Quarter,226.75,9.816081,80.232882,3,1
+TR-00002227,Contemporary Józsefváros Guesthouse - Free Parking,101.97,47.490622,19.079491,2,3
+TR-00002228,Hyatt Kalaban Koro at University District,49.83,12.594244,-8.042237,1,1
+TR-00002229,Sheraton Jaffa at Market Square,50.67,32.046400,34.754388,2,3
+TR-00002230,Charming Cabin Near Tagaytay,99.08,14.081264,120.963781,2,2
+TR-00002231,Hyatt Santiago de Cuba at Bell Rock,356.28,20.052835,-75.767066,2,2
+TR-00002232,Al Qā’im Luxury Loft,370.28,34.213642,40.522608,2,3
+TR-00002233,Ilidža Bungalow with Hot Tub,146.58,43.848242,18.296914,5,2
+TR-00002234,Jönköping Penthouse with Hot Tub,165.94,57.859590,14.350207,4,3
+TR-00002235,Stylish Ash Shuhadā’ Cottage with Family Friendly,477.58,30.564644,30.915839,3,2
+TR-00002236,Stylish Qingzhou Guesthouse - Garden Patio,49.16,36.699237,118.492740,5,5
+TR-00002237,Spacious Shchukino Penthouse with Walk to Restaurants,480.64,55.791558,37.451914,2,2
+TR-00002238,Chingford Luxury Guesthouse,53.34,51.616804,-0.010254,1,1
+TR-00002239,Hyatt West Ridge at University District,67.39,42.010881,-87.695945,1,1
+TR-00002240,Holiday Inn Mentougou at Arts Quarter,101.85,40.004181,116.041308,1,2
+TR-00002241,Contemporary Townhouse Near Rewāri,80.98,28.145772,76.605396,4,2
+TR-00002242,Hilton Menifee at Central Park,1000.70,33.697960,-117.176972,1,2
+TR-00002243,Boutique Villa Near Shahuwadi,1121.41,16.963401,73.832382,6,3
+TR-00002244,Bright Nottingham Villa - Resort Amenities,129.98,52.877075,-1.192227,2,3
+TR-00002245,Charming Hwadae Guesthouse - Private Pool,145.37,40.843492,129.509508,2,2
+TR-00002246,Hyatt Los Puertos de Altagracia at Main Street,91.39,10.674070,-71.496576,1,1
+TR-00002247,Sunny Borama Cabin - Walk to Restaurants,165.02,10.036198,43.225779,1,2
+TR-00002248,Longquan Penthouse with Kitchenette,54.71,24.551083,102.046376,6,3
+TR-00002249,Historic Suite Near Scranton,199.97,41.194888,-75.957955,2,2
+TR-00002250,Marriott Gwangju at Times Square,232.75,35.167376,126.924711,3,2
+TR-00002251,Stylish Resort Near Reconquista,116.08,-29.055958,-59.756883,3,4
+TR-00002252,Hilton Chisinau at Times Square,190.79,47.023451,28.825864,2,2
+TR-00002253,Residence Inn Ōshū at Arts Quarter,148.62,39.144147,141.118899,2,3
+TR-00002254,Charming Townhouse Near Lévis,825.11,46.813112,-71.183689,1,2
+TR-00002255,Bright Częstochowa Villa - Garden Patio,124.87,50.706720,19.078063,2,3
+TR-00002256,Zwickau Apartment with Walk to Restaurants,355.88,50.674167,12.497881,3,2
+TR-00002257,Contemporary Caloocan Townhouse with Private Pool,238.75,14.654779,120.960204,4,2
+TR-00002258,Spacious Chengxiang Villa with Walk to Restaurants,80.89,31.303327,109.695176,3,1
+TR-00002259,Shahecheng Studio with Private Pool,62.64,36.970624,114.509843,3,1
+TR-00002260,Seaside Tiquipaya Townhouse - Hot Tub,573.92,-17.319696,-66.210489,1,1
+TR-00002261,Banqiao Charming Penthouse,174.81,25.030135,121.447627,2,2
+TR-00002262,Boutique Condo Near Chihuahua,53.67,28.460313,-106.172378,3,3
+TR-00002263,Ouezzane Condo with Workspace Ready,89.86,34.915765,-5.567246,5,3
+TR-00002264,Cozy Kedungwuni Apartment - Free Parking,149.03,-6.936438,109.664490,1,1
+TR-00002265,Quiet Penthouse Near Salerno,86.48,40.646196,14.864440,2,1
+TR-00002266,Wuhan Modern Townhouse,76.11,30.536739,114.207906,4,2
+TR-00002267,Holiday Inn Verhunskyi at Bell Rock,62.85,48.588815,39.371698,1,2
+TR-00002268,Historic Nizip Townhouse with Hot Tub,387.66,37.030035,37.720928,1,2
+TR-00002269,Historic Al Khānkah Bungalow with Kitchenette,221.00,30.215549,31.380409,1,2
+TR-00002270,Modern Loft Near Songjiang,150.77,31.064799,121.226803,2,3
+TR-00002271,Hilton Benevides at Arts Quarter,749.45,-1.374617,-48.231992,4,2
+TR-00002272,Modern Jamshedpur Studio - Private Pool,91.34,22.811382,86.191690,1,2
+TR-00002273,Sheraton Baturaja at Main Street,80.99,-4.269700,104.218195,3,1
+TR-00002274,Sheraton Artux at Times Square,887.64,39.675938,76.152889,2,2
+TR-00002275,Ezhou Modern Loft,644.94,30.389519,114.843221,4,1
+TR-00002276,Historic Americana Suite with Resort Amenities,700.45,-22.719978,-47.325638,5,3
+TR-00002277,Seaside Studio Near Al Jadīd,660.78,27.057078,14.405316,2,1
+TR-00002278,Ragusa Loft with Quiet Neighborhood,89.23,37.063012,14.669601,5,2
+TR-00002279,Seaside Resort Near Sanlúcar de Barrameda,165.26,36.700462,-6.324004,1,1
+TR-00002280,Modern Wāshīm Penthouse - Free Parking,161.96,20.059881,77.160410,4,4
+TR-00002281,Batāla Boutique Guesthouse,67.83,31.871792,75.080427,1,2
+TR-00002282,Dchira El Jihadia Loft with Great Views,114.33,30.367905,-9.542977,3,1
+TR-00002283,Quiet Lublin Condo with Garden Patio,76.81,51.099065,22.785930,4,5
+TR-00002284,Quiet Shibīn al Kawm Cottage - Garden Patio,215.76,30.581048,31.031596,2,3
+TR-00002285,Cozy Birendranagar Condo with City Center,980.83,28.726632,81.498663,2,2
+TR-00002286,Renala Khurd Quiet Studio,161.84,30.885871,73.643156,5,2
+TR-00002287,Pimpri-Chinchwad Guesthouse with Kitchenette,237.40,18.613435,73.812323,3,3
+TR-00002288,Mainz Downtown Bungalow,65.28,50.016691,8.282743,5,3
+TR-00002289,Xianshuigu Charming Condo,96.42,38.938492,117.319010,4,3
+TR-00002290,Contemporary Kanuma Studio - Resort Amenities,720.85,36.552422,139.695217,4,3
+TR-00002291,Spacious Zheleznogorsk Condo - Private Pool,1163.55,56.130921,93.640750,2,1
+TR-00002292,Torbat-e Ḩeydarīyeh Spacious Guesthouse,497.25,35.137850,59.100735,4,1
+TR-00002293,Bright Phalaborwa Suite - Hot Tub,78.13,-24.087318,31.515764,1,2
+TR-00002294,Saint-Denis Modern Villa,227.53,-20.914217,55.449956,3,1
+TR-00002295,Boutique Kimhae Resort with Near Transit,104.18,35.297535,128.950875,2,1
+TR-00002296,Charming Studio Near Dimbokro,70.44,6.487150,-4.782731,1,1
+TR-00002297,Bright Richmond Apartment with Workspace Ready,767.82,37.909056,-77.580257,2,2
+TR-00002298,Hilton Centro Habana at Central Park,63.98,23.132082,-82.368909,4,3
+TR-00002299,Hilton Bayamón at Central Park,258.96,18.384372,-66.165323,4,2
+TR-00002300,Malanville Loft with Garden Patio,477.30,11.844289,3.216845,4,1
+TR-00002301,Bright Trà Vinh Penthouse - Balcony Views,62.41,9.837994,106.456081,3,2
+TR-00002302,Bright Birnin Kebbi Bungalow - Garden Patio,729.20,12.472370,4.234200,2,1
+TR-00002303,Charming Apartment Near Laohekou,125.18,32.380533,111.619656,1,1
+TR-00002304,Ivanovskoye Cottage with Workspace Ready,168.35,55.760581,37.826711,2,3
+TR-00002305,Sunny Dushanbe Resort with Workspace Ready,69.87,38.367070,69.011414,3,1
+TR-00002306,Residence Inn Thanlyin at Old Town,382.46,16.772726,96.249528,1,1
+TR-00002307,Charming Gifu Condo - Balcony Views,237.10,35.416913,136.796930,4,1
+TR-00002308,Seaside Lancaster Studio with Garden Patio,96.15,34.712408,-118.093251,1,2
+TR-00002309,Contemporary Cottage Near Riverside,841.75,33.997035,-117.421117,3,4
+TR-00002310,Cozy Musashimurayama Condo with Kitchenette,128.68,35.751315,139.430059,4,1
+TR-00002311,Austin Resort with Balcony Views,185.25,30.345278,-97.813627,2,2
+TR-00002312,Modern Kartasura Cottage with Hot Tub,262.04,-7.591712,110.722590,2,1
+TR-00002313,Spacious Villa Near Kota Kinabalu,95.23,5.978637,116.066178,4,3
+TR-00002314,Bellampalli Sunny Condo,226.60,19.056182,79.456357,1,2
+TR-00002315,Abaetetuba Boutique Resort,104.53,-1.709056,-48.928234,1,2
+TR-00002316,Bright Buffalo Bungalow with City Center,246.38,42.874363,-78.874828,3,2
+TR-00002317,Modern Omsk Villa with Quiet Neighborhood,163.71,55.342062,73.160696,2,3
+TR-00002318,Luxury Cabin Near Gion,177.34,34.437531,132.472708,2,2
+TR-00002319,Ajmer Bungalow with Garden Patio,394.50,26.498438,74.663169,6,4
+TR-00002320,Contemporary Port Said Loft - Quiet Neighborhood,272.01,31.250208,32.254649,2,3
+TR-00002321,Yamatokōriyama Suite with Quiet Neighborhood,123.50,34.596279,135.745948,5,5
+TR-00002322,Lodi Penthouse with Rooftop Terrace,107.50,38.167113,-121.299758,5,1
+TR-00002323,Luxury Villa Near Bo,229.32,8.079178,-11.893730,2,2
+TR-00002324,Rustavi Cozy Bungalow,52.37,41.529589,44.932752,3,4
+TR-00002325,Totonicapán Luxury Condo,78.28,14.956856,-91.301884,3,1
+TR-00002326,Dubai Silicon Oasis Quiet Bungalow,231.81,25.100518,55.387028,1,2
+TR-00002327,Sunny Champaign Townhouse with Kitchenette,66.95,39.936649,-88.158283,2,3
+TR-00002328,Contemporary Melbourne Studio with Great Views,102.00,-37.813927,144.963634,3,2
+TR-00002329,Erfurt Spacious Studio,64.64,50.909116,10.972215,3,4
+TR-00002330,Spacious Iserlohn Penthouse - Balcony Views,693.60,51.406965,7.710833,2,3
+TR-00002331,Holiday Inn Mopti at Riverfront,79.26,14.442446,-4.631035,1,2
+TR-00002332,Downtown Sokcho Apartment with Kitchenette,980.81,38.131776,128.627412,4,1
+TR-00002333,Hilton Paralakhemundi at Riverfront,403.91,18.732410,84.033264,1,2
+TR-00002334,Palaió Fáliro Stylish Villa,74.39,37.937672,23.704766,1,2
+TR-00002335,Marriott Leganés at University District,183.28,40.316076,-3.775722,2,1
+TR-00002336,Seaside Khomeyn Guesthouse with Family Friendly,56.37,33.495297,49.947880,1,2
+TR-00002337,Charming Studio Near Chūō,304.76,35.660616,139.781327,5,3
+TR-00002338,Lianozovo Historic Villa,146.28,55.895783,37.580506,1,2
+TR-00002339,Kunduz Guesthouse with Great Views,171.52,36.638174,68.935863,2,2
+TR-00002340,Stylish Masasi Resort with City Center,63.99,-10.918800,38.344888,2,1
+TR-00002341,Yangchun Charming Cabin,119.71,22.222872,111.821239,4,4
+TR-00002342,Spacious Zhengding Bungalow with Balcony Views,239.67,38.109841,114.545485,2,1
+TR-00002343,Fuencarral-El Pardo Seaside Studio,114.60,40.501363,-3.719230,3,4
+TR-00002344,Tandil Sunny Cabin,396.34,-37.018358,-59.316299,3,4
+TR-00002345,Marriott Mianyang at Main Street,110.08,33.234579,106.729196,3,4
+TR-00002346,Ueda Resort with Kitchenette,48.82,36.313923,138.387764,3,1
+TR-00002347,Nacala Penthouse with Family Friendly,46.54,-15.032628,40.896293,4,1
+TR-00002348,Residence Inn Perth at Main Street,285.17,-32.052067,115.991577,1,2
+TR-00002349,Bright Cottage Near Xingyi,202.92,25.164694,104.944091,3,4
+TR-00002350,Spacious Bungalow Near Porto Seguro,81.09,-16.294841,-38.852942,2,3
+TR-00002351,Hanjia Contemporary Cabin,370.67,29.422898,108.093664,3,4
+TR-00002352,Bright Cottage Near Idanre,138.13,7.047011,5.117845,2,1
+TR-00002353,Spacious Nizāmābād Penthouse - City Center,392.54,18.685903,78.065441,3,4
+TR-00002354,Contemporary Bogor Condo - Hot Tub,425.15,-6.583439,106.816815,2,2
+TR-00002355,Winejok Penthouse with City Center,175.95,8.795793,27.329468,3,3
+TR-00002356,Sheraton Siem Reap at University District,86.26,13.426479,103.789402,1,2
+TR-00002357,Historic Townhouse Near Buda,125.39,47.503111,19.031026,2,1
+TR-00002358,Helsingborg Cottage with Family Friendly,355.97,55.983045,12.830705,3,1
+TR-00002359,Luxury Apartment Near Quận Mười,62.14,10.767021,106.665760,2,2
+TR-00002360,Bright Townhouse Near Bhilwara,522.08,25.395359,74.521230,1,2
+TR-00002361,Bright Chapayevsk Apartment with Quiet Neighborhood,181.01,53.044175,49.684983,4,5
+TR-00002362,Residence Inn Sherpur at Main Street,434.31,25.053223,89.990894,2,1
+TR-00002363,Spacious Kondoa Apartment - Private Pool,100.23,-4.705960,35.544420,3,4
+TR-00002364,Residence Inn Kawagoe at Riverfront,246.51,35.904342,139.471788,1,2
+TR-00002365,Brāhmanbāria Cottage with Workspace Ready,60.12,24.018035,91.132065,4,3
+TR-00002366,Pār Naogaon Modern Resort,1124.69,24.845774,88.845738,2,2
+TR-00002367,Tādepalle Cabin with Free Parking,208.40,16.470604,80.593932,6,3
+TR-00002368,Charming Barakaldo Resort - Hot Tub,443.83,43.278772,-2.967281,2,1
+TR-00002369,Elegant Gdańsk Condo - Balcony Views,528.03,54.338543,18.657198,4,4
+TR-00002370,Sumida Suite with Workspace Ready,157.85,35.725179,139.814355,4,3
+TR-00002371,Elegant Zwolle Studio - Free Parking,65.22,52.499436,6.073379,2,2
+TR-00002372,Cozy Anhanguera Studio - Great Views,174.52,-23.435988,-46.782089,1,1
+TR-00002373,Sheraton Kyzyl at Old Town,75.04,51.784638,94.300690,4,1
+TR-00002374,Residence Inn Presidente Prudente at Market Square,1149.22,-22.137844,-51.654161,3,2
+TR-00002375,Charming Suite Near Döbling,174.42,48.255003,16.321291,2,3
+TR-00002376,Seaside Schenectady Townhouse - Workspace Ready,153.12,42.822559,-73.968331,2,3
+TR-00002377,Residence Inn Ouro Preto at Main Street,112.52,-20.381441,-43.660815,2,3
+TR-00002378,Kawaguchi Resort with Near Transit,81.99,35.796617,139.715154,1,1
+TR-00002379,Spacious Villa Near Rewa,119.66,24.437458,81.356509,2,1
+TR-00002380,Bungoma Spacious Bungalow,148.28,0.502135,34.525754,2,1
+TR-00002381,Daloa Cozy Bungalow,376.74,6.975939,-6.579862,6,2
+TR-00002382,Historic Canaã dos Carajás Condo with Resort Amenities,604.82,-6.565934,-49.756286,5,1
+TR-00002383,Huaiyang Loft with Family Friendly,177.47,37.747690,114.479899,3,3
+TR-00002384,Cozy Studio Near Anderlecht,1149.32,50.827060,4.317218,2,1
+TR-00002385,Charming Villa Near Hamburg,48.96,53.547214,9.998030,1,2
+TR-00002386,Hyatt Anshun at Times Square,433.54,26.135241,105.964398,1,2
+TR-00002387,Sunny Apartment Near Sheptytskyi,472.42,50.200315,24.003969,2,1
+TR-00002388,Spacious Niš Suite - City Center,407.71,43.334872,21.864166,3,4
+TR-00002389,Boutique Puente Alto Loft - Private Pool,102.51,-33.603430,-70.591169,2,1
+TR-00002390,Downtown Nevşehir Guesthouse with City Center,83.91,38.677607,34.579663,4,1
+TR-00002391,Hyatt Nkpor at Main Street,122.80,6.131216,6.839061,6,3
+TR-00002392,Potsdam Downtown Condo,103.48,52.460214,13.072558,1,1
+TR-00002393,Historic Cottage Near Monywa,220.29,21.944313,94.853566,3,3
+TR-00002394,Hyatt Wik’ro at Bell Rock,220.09,13.837720,39.496786,3,4
+TR-00002395,Historic Yeongju Loft - Garden Patio,134.45,36.918528,128.714447,3,2
+TR-00002396,Residence Inn Ganzhou at Old Town,151.78,26.101679,115.032401,2,1
+TR-00002397,Araguaína Cabin with Kitchenette,963.24,-7.257919,-48.261636,4,4
+TR-00002398,Contemporary Minya Resort - Quiet Neighborhood,395.94,28.154360,30.723955,1,1
+TR-00002399,Cox’s Bāzār Elegant Studio,259.42,21.174752,91.794279,2,3
+TR-00002400,Xiuying Resort with Private Pool,75.27,20.021255,110.274882,4,3
+TR-00002401,Contemporary Verona Cabin - Balcony Views,108.05,45.288733,10.949977,4,5
+TR-00002402,Cozy Cabin Near Hisar,115.31,29.174046,75.777853,5,3
+TR-00002403,Shekhupura Sunny Bungalow,345.36,31.749083,74.025779,3,4
+TR-00002404,Modern Loft Near Beni Mellal,113.42,32.241775,-6.411443,3,3
+TR-00002405,Raurkela Industrial Township Quiet Townhouse,156.73,22.205361,84.868585,5,5
+TR-00002406,Cadiz Suite with Quiet Neighborhood,242.58,10.955404,123.284785,4,1
+TR-00002407,Seaside Ventura Condo - Kitchenette,372.37,34.252789,-119.328331,3,4
+TR-00002408,Stylish Sejong Suite with Free Parking,471.01,36.575309,127.349927,1,2
+TR-00002409,Jaén Downtown Suite,72.09,37.703541,-3.759718,4,2
+TR-00002410,Moundou Villa with Garden Patio,378.66,8.404804,16.292197,3,2
+TR-00002411,Ivano-Frankivsk Suite with Resort Amenities,210.32,48.956573,24.664139,2,3
+TR-00002412,Seaside Chirchiq Penthouse with Workspace Ready,300.27,41.479627,69.616603,4,3
+TR-00002413,Hilton Yishan at Riverfront,204.43,36.158407,118.627220,2,1
+TR-00002414,Sunny Iranshahr Townhouse with Free Parking,172.02,27.016484,60.586729,3,3
+TR-00002415,Marriott Esteio at Harbor View,115.66,-29.855713,-51.181709,4,2
+TR-00002416,Charming Onomichi Villa - Workspace Ready,403.85,34.385579,133.178980,1,2
+TR-00002417,Quiet Loft Near Kapar,445.58,3.122486,101.378907,3,2
+TR-00002418,Tsurugashima Resort with Garden Patio,174.34,35.968573,139.399622,3,1
+TR-00002419,Bright Wuhu Bungalow with Quiet Neighborhood,132.14,31.294544,118.463231,1,2
+TR-00002420,Contemporary Campo Grande Condo with Quiet Neighborhood,99.85,-23.667212,-46.683822,4,4
+TR-00002421,Contemporary Loft Near Kunnamkulam,62.89,10.697055,76.051105,2,2
+TR-00002422,Stylish Villa Near Valenzuela,228.26,14.697962,120.964072,1,2
+TR-00002423,Yokota Bungalow with Walk to Restaurants,65.77,35.747764,139.394750,1,2
+TR-00002424,Boutique Padre Hurtado Cottage - Great Views,175.88,-33.592250,-70.833149,2,3
+TR-00002425,Hyatt Perpignan at Riverfront,210.53,42.421297,2.987235,2,3
+TR-00002426,Bright Bungalow Near Bistriţa,89.90,47.069966,24.338296,2,3
+TR-00002427,Downtown Cabin Near Gjakovë,225.00,42.458347,20.380840,2,3
+TR-00002428,Elegant Iseyin Bungalow - Free Parking,999.16,7.850080,3.712016,2,1
+TR-00002429,Hyatt Malapatan at Main Street,166.53,5.993792,125.257825,4,5
+TR-00002430,Sheraton Jinfeng at Central Park,329.45,28.234648,116.560979,2,3
+TR-00002431,Carapicuíba Guesthouse with Quiet Neighborhood,201.23,-23.525852,-46.824978,4,3
+TR-00002432,Holiday Inn Arganzuela at Arts Quarter,166.82,40.403992,-3.692420,1,1
+TR-00002433,Spacious Rodriguez Resort with Workspace Ready,306.39,14.740048,121.201331,3,3
+TR-00002434,Tsuruoka Resort with City Center,104.82,38.654525,139.897238,4,1
+TR-00002435,Seaside Apartment Near Kolhāpur,258.71,16.691022,74.313130,5,5
+TR-00002436,Cozy Campos dos Goytacazes Bungalow - Resort Amenities,377.15,-21.623471,-41.355585,2,2
+TR-00002437,Cozy Pyatigorsk Villa with Great Views,117.32,44.106173,43.082513,2,1
+TR-00002438,Elegant Xincheng Villa with Great Views,65.28,41.467666,82.955611,1,1
+TR-00002439,Bright Guesthouse Near Rabkavi,225.43,16.482038,75.118081,2,3
+TR-00002440,Modern Apartment Near Mohammadpur,114.61,24.874672,88.632641,3,2
+TR-00002441,Sunny Hachiōji Penthouse - Garden Patio,65.65,35.668958,139.330229,4,1
+TR-00002442,Lusail Cozy Resort,68.67,25.371810,51.546737,2,3
+TR-00002443,Dadu Luxury Loft,99.63,26.733175,67.720471,4,1
+TR-00002444,Bartın Bright Loft,107.11,41.461197,32.218011,6,4
+TR-00002445,Charming Gandia Cabin - Balcony Views,236.04,38.960876,-0.151499,3,1
+TR-00002446,Seaside Tawau Cabin with Quiet Neighborhood,213.42,4.340385,117.838601,4,3
+TR-00002447,Holiday Inn Hollywood at Times Square,165.35,25.985114,-80.161007,4,1
+TR-00002448,Latina Charming Suite,921.68,40.390178,-3.751285,6,4
+TR-00002449,Pagoh Loft with Quiet Neighborhood,159.35,2.149096,102.783112,2,1
+TR-00002450,Boutique Cottage Near Cirebon,150.34,-6.699692,108.536579,2,2
+TR-00002451,Downtown Guesthouse Near Surulere,1011.31,6.504391,3.354251,4,1
+TR-00002452,Sunrise Manor Apartment with Kitchenette,232.29,36.200692,-115.061135,1,2
+TR-00002453,Sunny Dazhong Apartment with Kitchenette,246.63,33.223147,120.470694,3,1
+TR-00002454,Contemporary Haveli Lakha Bungalow with Garden Patio,53.56,30.421302,73.667965,2,2
+TR-00002455,Historic Cottage Near Koreatown,107.36,34.052883,-118.284264,4,2
+TR-00002456,Luxury Loft Near Changning,188.16,28.631430,104.864984,6,5
+TR-00002457,Hyatt Pongch’ŏn-ŭp at Central Park,314.98,38.184728,126.210656,5,4
+TR-00002458,Tianshui Luxury Studio,79.85,34.611665,105.711133,2,2
+TR-00002459,Stylish Libertad Resort - Walk to Restaurants,118.62,8.936734,125.518197,2,2
+TR-00002460,Sitiawan Historic Guesthouse,164.82,4.219369,100.708550,2,3
+TR-00002461,Sheraton Hiratsuka at Harbor View,74.05,35.305597,139.325162,2,2
+TR-00002462,Lake Elsinore Loft with Hot Tub,75.40,33.659024,-117.302792,4,1
+TR-00002463,Downtown Bungalow Near Tinaquillo,218.13,9.989478,-68.329817,1,2
+TR-00002464,Downtown Cabin Near General Santos,203.58,6.162790,125.129525,4,4
+TR-00002465,Elegant Bungalow Near Saint Petersburg,474.78,59.930570,30.314102,1,1
+TR-00002466,Charming Huangpu Bungalow with Garden Patio,134.90,31.230041,121.487639,5,4
+TR-00002467,Zawiya Modern Cottage,148.69,32.747645,12.722698,2,3
+TR-00002468,Bright Oulad Teïma Townhouse with Resort Amenities,86.90,30.456719,-9.229145,3,3
+TR-00002469,Hyatt Kashiwazaki at Harbor View,237.57,37.377977,138.625854,5,2
+TR-00002470,Sheraton Moroni at University District,177.63,-11.222511,42.914223,3,1
+TR-00002471,Hilton Bytom at Riverfront,84.14,50.358138,18.917500,3,2
+TR-00002472,Pachuca de Soto Penthouse with Quiet Neighborhood,417.53,20.071911,-98.881156,2,2
+TR-00002473,Boutique Akola Cottage - Private Pool,481.71,20.852258,77.119399,2,3
+TR-00002474,Spacious Phuket Loft - Balcony Views,88.05,7.881524,98.394491,1,1
+TR-00002475,Gwangmyeong Spacious Guesthouse,184.34,37.488085,126.866656,2,3
+TR-00002476,Sheraton Tonghua at Times Square,65.34,41.849730,125.766866,2,3
+TR-00002477,Historic Ipiranga Condo - Hot Tub,887.24,-23.604646,-46.615177,1,1
+TR-00002478,Elegant Gyeongsan-si Suite with Quiet Neighborhood,190.33,35.779841,128.716319,2,3
+TR-00002479,Historic Cabin Near Brookes Point,208.97,8.578248,118.182504,3,1
+TR-00002480,Quiet Newport News Guesthouse - Balcony Views,352.32,36.952800,-76.409943,2,3
+TR-00002481,Cozy Ambur Townhouse - Walk to Restaurants,119.25,12.802878,78.747629,3,2
+TR-00002482,Elegant Resort Near Kstovo,51.06,56.237617,44.150518,5,5
+TR-00002483,Sheraton Godean at Harbor View,496.79,-7.757786,110.309037,4,3
+TR-00002484,Residence Inn Santa Cruz at Bell Rock,59.65,15.653431,120.061046,5,4
+TR-00002485,Downtown Kishiwada Resort - Quiet Neighborhood,407.58,34.464541,135.359015,3,3
+TR-00002486,Hilton Itanhaém at Old Town,68.41,-24.210737,-46.824011,1,1
+TR-00002487,Shāhzādpur Suite with Near Transit,389.10,24.140194,89.598591,4,4
+TR-00002488,Stylish Bungalow Near Changyi,69.89,36.921892,119.356473,2,1
+TR-00002489,Hindupur Elegant Suite,45.50,13.652874,77.507556,3,1
+TR-00002490,Samarinda Cottage with Free Parking,49.35,-0.448134,117.140000,2,3
+TR-00002491,Iruma Loft with Kitchenette,110.84,35.822521,139.371508,1,2
+TR-00002492,Osorno Guesthouse with Near Transit,120.88,-40.435436,-73.432100,2,3
+TR-00002493,Elegant Kissidougou Cabin - Free Parking,349.82,9.165506,-10.152488,1,2
+TR-00002494,Charming Ljubljana Condo with Family Friendly,73.94,46.232423,14.405452,2,3
+TR-00002495,Cozy Danao Cabin with Hot Tub,115.36,10.495987,123.989775,3,3
+TR-00002496,Hilton Port-au-Prince at Main Street,189.97,18.532077,-72.326778,2,3
+TR-00002497,Stylish Shanghai Resort with City Center,186.76,31.226115,121.448640,2,3
+TR-00002498,Luxury Ōta Loft with Family Friendly,698.21,36.329323,139.348913,3,2
+TR-00002499,Sheraton La Paz at Arts Quarter,190.03,23.672139,-110.066076,4,3
+TR-00002500,Charming Condo Near Ntuzuma,156.70,-29.701985,30.917078,1,1
