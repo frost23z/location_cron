@@ -133,3 +133,29 @@ MAILERS = {
         "BACKEND": "django.core.mail.backends.console.EmailBackend",
     },
 }
+
+LOG_DIR = BASE_DIR / "logs"
+LOG_DIR.mkdir(exist_ok=True)
+
+LOGGING = {
+    "version": 1,
+    "disable_existing_loggers": False,
+    "formatters": {
+        "simple": {"format": "{asctime} {levelname:<8} {name}: {message}", "style": "{"},
+    },
+    "handlers": {
+        "console": {"class": "logging.StreamHandler", "level": "ERROR", "formatter": "simple"},
+        "file": {
+            "class": "logging.handlers.RotatingFileHandler",
+            "filename": LOG_DIR / "import_property_data.log",
+            "maxBytes": 5 * 1024 * 1024,  # 5 MB per file
+            "backupCount": 5,  # keep import_property_data.log plus 5 older files
+            "encoding": "utf-8",
+            "level": "INFO",
+            "formatter": "simple",
+        },
+    },
+    "loggers": {
+        "import_property_data": {"handlers": ["console", "file"], "level": "INFO"},
+    },
+}
