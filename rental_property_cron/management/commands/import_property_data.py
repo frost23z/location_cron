@@ -7,7 +7,11 @@ from django.db import transaction
 
 from rental_property_cron.models import PropertyImage, RentalProperty, Review
 from rental_property_cron.utils.find_location import resolve_location
-from rental_property_cron.utils.ratings import average_score, group_scores
+from rental_property_cron.utils.ratings import (
+    average_score,
+    group_scores,
+    merge_with_existing,
+)
 from rental_property_cron.utils.resolve_import_dir import load_files, resolve_import_dir
 
 logger = logging.getLogger("import_property_data")
@@ -41,11 +45,13 @@ class Command(BaseCommand):
             )
             for review_row in raw_data.review_rows
         ]
-        scores = group_scores(review_list)
+
+        property_ids = [row["property_id"] for row in raw_data.property_rows]
+        scores = group_scores(merge_with_existing(review_list, property_ids))
 
         existing_properties = RentalProperty.objects.only(
             "coordinates", "location", "country_code"
-        ).in_bulk([row["property_id"] for row in raw_data.property_rows])
+        ).in_bulk(property_ids)
 
         property_images = []
 
