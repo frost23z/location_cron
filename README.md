@@ -95,11 +95,13 @@ Every table has `created_at` and `updated_at`.
 ### How the import works
 
 - `coordinates` is built from the CSV latitude and longitude.
-- `location` and `country_code` come from the location whose `bounding_polygon` contains the property. If polygons overlap, the location with the closest point wins. If none contains it, both stay empty and the command prints a warning.
-- `average_rating` is the mean of the property's scores in `property_review.csv`, rounded to 2 decimals. It is empty for properties with no reviews. This assumes each file holds the full set of reviews.
+- `location` and `country_code` come from the location whose `bounding_polygon` contains the property. If polygons overlap, the location with the closest point wins.
+- For a property that is already stored, the location is only matched again when its new coordinates are more than 100 m from the stored ones (or when it has no location yet). Otherwise it keeps its current location. The coordinates themselves are always updated. A location change is logged at INFO level.
+- If no location contains a property, `location` and `country_code` stay empty and an error is logged (`No location matched for property ...`). Logs go to the console and to `logs/import_property_data.log`.
+- `average_rating` is the mean of all the property's review scores, rounded to 2 decimals: the reviews already stored plus the ones in the file. A review whose `review_id` is already stored counts once, with the new score. It is empty for properties with no reviews.
 - `feature_image` is the first image URL.
 - `synced` is `False` for new rows and is never changed by the import.
-- Re-running is safe: new rows are inserted, rows whose values changed are updated, and unchanged rows are left alone, so `updated_at` only moves when something changed.
+- Re-running is safe: rows are inserted or updated by their key (`property_id`, `review_id`, or `property_id` + `url`), so nothing is duplicated. Every row in the file gets a new `updated_at`.
 - Everything runs in one transaction, so a failed import leaves the tables unchanged.
 - The import never deletes rows. Anything removed from a later file stays in the database.
 
